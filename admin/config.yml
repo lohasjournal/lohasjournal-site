@@ -1,0 +1,21 @@
+backend:
+  name: github
+  repo: lohasjournal/lohasjournal-site
+  branch: main
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+locale: zh_Hant
+collections:
+  - name: articles
+    label: 文章
+    folder: "content/articles"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: 標題, name: title, widget: string }
+      - { label: 分類, name: category, widget: select, options: ["樂活提案", "季節時刻", "旅遊知識", "目的地指南"] }
+      - { label: 摘要, name: summary, widget: text }
+      - { label: 封面圖, name: cover, widget: image, required: false }
+      - { label: 對應行程團號, name: tour_code, widget: string, required: false }
+      - { label: 對應行程連結, name: tour_url, widget: string, required: false }
+      - { label: 內文, name: body, widget: markdown }
