@@ -410,7 +410,21 @@ var ARTICLES = [
 ];
 
 function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
-function byId(id){for(var i=0;i<ARTICLES.length;i++)if(ARTICLES[i].id===id)return ARTICLES[i];return null;}
+/* 後台 CMS 文章 slug → 內建版 id 對照：CMS 版載入後取代同篇內建版（去重），
+   首頁主視覺、精選與既有 #/article/... 連結因此都指向 CMS 版。 */
+var CMS_ALIAS={
+  "tohoku-ginzan":"tohoku-snow",
+  "kyushu-winter":"kyushu-winter",
+  "kansai-winter":"kansai-family",
+  "onsen-trivia":"onsen-knowledge",
+  "taiwan-winter-map":"taiwan-winter",
+  "strawberry-season":"strawberry-season"
+};
+function byId(id){
+  for(var i=0;i<ARTICLES.length;i++)if(ARTICLES[i].id===id)return ARTICLES[i];
+  if(id&&id.indexOf("cms-")===0&&CMS_ALIAS[id.slice(4)])return byId(CMS_ALIAS[id.slice(4)]);
+  return null;
+}
 function metaHtml(a){
   var parts=[];
   if(a.date) parts.push('<span>'+esc(a.date)+'</span>');
@@ -445,7 +459,10 @@ function home(){
     +'<a class="btn ghost" href="#/cat/seasons">看季節時刻</a></div>'
     +'<p class="credit">'+esc(hero.credit)+'</p></div>';
 
-  var latest=ARTICLES.filter(function(a){return a.cms;}).slice(0,6);
+  /* 最新文章排除已在主視覺與編輯精選出現的文章，避免首頁同篇重複 */
+  var featured={}; featured[hero.id]=1;
+  picks.forEach(function(a){featured[a.id]=1;});
+  var latest=ARTICLES.filter(function(a){return a.cms&&!featured[a.id];}).slice(0,6);
   if(latest.length){
     h+='<section><div class="wrap"><div class="sec-head"><h2>最新文章</h2><p>新鮮出爐的目的地故事</p>'
       +'<a href="#/cat/destinations">全部文章 →</a></div><div class="grid">'
@@ -625,9 +642,11 @@ function render(keepPlace){
 
 /* ============================================================
    後台文章串接：Sveltia CMS 把文章存到 GitHub repo 的
-   content/articles/*.md，前台載入時透過 GitHub API 讀取，
-   與內建六篇一起顯示。API 失敗（限流、尚無文章、離線）時
-   靜默維持內建六篇，不空白、不報錯。
+   content/articles/*.md，前台載入時透過 GitHub API 讀取。
+   去重：讀到 CMS 文章時以 CMS 版為唯一來源——同 slug
+   （CMS_ALIAS 對照）或同標題的內建版隱藏，編輯後台即反映
+   前台；CMS 讀取失敗（限流、尚無文章、離線）時才顯示
+   內建六篇，不空白、不報錯。
    ============================================================ */
 var CMS_API="https://api.github.com/repos/lohasjournal/lohasjournal-site/contents/content/articles";
 var CMS_SITE="https://lohasjournal.com";
@@ -781,7 +800,8 @@ function parseCmsArticle(name,text){
   var date=/^\d{4}-\d{2}-\d{2}/.test(fm.date||"")?fm.date.slice(0,10):"";
   var mins=Math.max(1,Math.ceil(plainText(bodyTrim).length/400));
   return {
-    id:"cms-"+slug, cms:true, cat:cat, region:(fm.region||"").trim(),
+    id:"cms-"+slug, slug:slug, coverSet:!!safeUrl(fm.cover,true),
+    cms:true, cat:cat, region:(fm.region||"").trim(),
     season:(fm.season||"").trim(), title:title, dek:dek,
     img:resolveCover(fm.cover,cat), alt:title, credit:"",
     date:date, read:"約 "+mins+" 分鐘",
@@ -839,18 +859,36 @@ function loadCmsArticles(){
       }));
     })
     .then(function(arts){
-      var seen={},fresh=[];
-      ARTICLES.forEach(function(a){seen[a.id]=1;seen["t:"+a.title]=1;});
+      var builtin=ARTICLES.filter(function(a){return !a.cms;});
+      var byBuiltinId={},byBuiltinTitle={};
+      builtin.forEach(function(a){byBuiltinId[a.id]=a;byBuiltinTitle[a.title]=a;});
+      var claimed={},seenSlug={},seenTitle={},fresh=[];
       (arts||[]).forEach(function(a){
-        if(!a||seen[a.id]||seen["t:"+a.title]) return;
-        seen[a.id]=1;seen["t:"+a.title]=1;fresh.push(a);
+        if(!a||seenSlug[a.slug]||seenTitle[a.title]) return;
+        seenSlug[a.slug]=1;seenTitle[a.title]=1;
+        var match=null;
+        if(CMS_ALIAS[a.slug]&&byBuiltinId[CMS_ALIAS[a.slug]]) match=byBuiltinId[CMS_ALIAS[a.slug]];
+        else if(byBuiltinTitle[a.title]) match=byBuiltinTitle[a.title];
+        if(match&&!claimed[match.id]){
+          claimed[match.id]=1;
+          a.id=match.id; /* 沿用內建 id，主視覺／精選／舊連結都指向 CMS 版 */
+          /* CMS 欄位優先；後台未填的顯示欄位才用內建版補齊，版面不變 */
+          if(!a.coverSet){a.img=match.img;a.alt=match.alt;a.credit=match.credit;}
+          if(!a.region) a.region=match.region;
+          if(!a.season) a.season=match.season;
+          if(!a.date) a.date=match.date;
+        }
+        fresh.push(a);
       });
       if(!fresh.length) return;
       fresh.sort(function(x,y){
         if(x.date!==y.date) return x.date<y.date?1:-1;
         return x.title<y.title?-1:1;
       });
-      ARTICLES=fresh.concat(ARTICLES);
+      /* 隱藏已被 CMS 版取代的內建版，首頁／分類／搜尋都不重複 */
+      ARTICLES=fresh.concat(builtin.filter(function(a){
+        return !claimed[a.id]&&!seenTitle[a.title];
+      }));
       render(true);
     })
     .catch(function(){/* 靜默維持內建六篇 */});
