@@ -2,7 +2,7 @@
 title: "清邁清萊雙城6日：白廟、金三角、大象保育營與泰北慢旅"
 category: "樂活提案"
 summary: "清萊白廟、金三角遊船、清邁雙龍寺、大象保育營與泰式料理教學，泰北慢旅六天，景點深度介紹與旅人經驗。"
-cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/20171106_Wat_Phra_That_Doi_Suthep_0103_DxO.jpg/1280px-20171106_Wat_Phra_That_Doi_Suthep_0103_DxO.jpg"
+cover: "/images/uploads/chiangmai-elephants.jpg"
 tour_code: "CNX06FD270216S"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?CNX06FD270216S"
 ---
@@ -19,6 +19,9 @@ tour_url: "https://www.lohastravel.com.tw/travel_content.html?CNX06FD270216S"
 古城內的柴迪隆寺 Wat Chedi Luang 有巨大的磚造佛塔遺跡，雖然塔頂在古代地震中損毀，殘缺反而更有歷史感，是理解清邁古城最好的起點。古城散步的訣竅是不用排滿景點，找一間咖啡館坐下來，看僧侶、旅人與在地人交錯而過，這就是清邁的生活感。尼曼文創商圈 One Nimman 則是清邁的潮流面，文創小店、咖啡館與 MAYA 百貨集中，適合買伴手禮與拍照。
 
 ## 大象保育營：與溫柔巨人的相遇
+
+![大象保育營](https://lohasjournal.com/images/uploads/chiangmai-elephants.jpg)
+*大象保育營｜照片：付費素材庫（使用者提供）*
 
 Mae Taeng 友善大象保育營安排象語訓練互動、餵食大象與體驗幫大象洗澡。近年泰國旅遊越來越重視動物友善，保育營強調以照顧與互動取代表演，讓旅人近距離認識大象的生活。旅人提醒：穿可以弄髒、弄濕的衣服與涼鞋，幫大象洗澡一定會濕；聽工作人員指示，不要站在大象正後方，不要大聲喧嘩嚇到牠們。餵食時把食物放在象鼻上，看牠靈活地捲入口中，是很多人整趟最難忘的畫面。帶小孩的家庭在這裡收穫最多，因為這不是看表演，而是真正的生命教育。
 
