@@ -1,6 +1,7 @@
 ---
 title: "關西 5 日：滋賀戲雪、清水寺、奈良小鹿與草莓"
 category: "樂活提案"
+cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kiyomizu-dera%2C_Kyoto%2C_November_2016_-01.jpg/1280px-Kiyomizu-dera%2C_Kyoto%2C_November_2016_-01.jpg"
 summary: "滋賀雪樂園戲雪、新鮮草莓、清水寺與奈良小鹿，關西冬天深度介紹。"
 tour_code: "OSA05BR270115CH"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?OSA05BR270115CH"
