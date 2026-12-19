@@ -2,7 +2,7 @@
 title: "東北雪國：銀山溫泉、森吉山樹冰與秋田雪境鐵道"
 category: "樂活提案"
 summary: "銀山溫泉雪夜、森吉山樹冰、秋田內陸鐵道與松島遊船，東北冬天最夢幻的五天，景點深度介紹與旅人經驗。"
-cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Night_in_Ginzan_Onsen_town_January_2022_A.jpg/1280px-Night_in_Ginzan_Onsen_town_January_2022_A.jpg"
+cover: "/images/uploads/ginzan-onsen-paid.jpg"
 tour_code: "HNA05JX270316CW"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?HNA05JX270316CW"
 ---
