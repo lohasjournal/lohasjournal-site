@@ -15,12 +15,18 @@ tour_url: "https://www.lohastravel.com.tw/"
 先確認團體類型與成員組成，行程設計才不會失焦。
 
 ## 目的地怎麼選
+
+![沖繩海灘](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Furuzamami_beach_Okinawa_Zamami.jpg/1280px-Furuzamami_beach_Okinawa_Zamami.jpg)
+*沖繩海灘｜照片：Hashi photo，CC BY 3.0（Wikimedia Commons）*
 冬天日本雪國與溫泉、春天櫻花、夏天海島、秋天紅葉，季節決定目的地。第一次團體出國，日本、韓國、泰國飛行時間短、食物接受度高、購物方便，最不容易踩雷；想深度一點，歐洲河輪、瑞士、北歐適合長天數與預算較高的團體。國內團體旅遊則適合長輩與小孩，阿里山、日月潭、花東、墾丁都是經典。選目的地時同時考慮飛行時間、時差、飲食、醫療與成員體力，不要只看照片漂亮。
 
 ## 預算怎麼分配
 團體旅遊費用主要包括機票、住宿、餐食、交通、門票、領隊導遊與保險。預算有限時，優先保住宿與交通品質，景點可精簡；預算充足時，升級溫泉旅館、特色餐食與自由活動安排。去過的人提醒：不要只比總價，要看住宿地點、餐食內容、購物站安排、自費項目與小費是否包含，寫清楚才不會出發後有爭議。樂活旅遊提案時會把包含與不包含項目列明，讓主辦人好向團員說明。
 
 ## 行程節奏設計
+
+![京都嵐山竹林](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bamboo_Forest%2C_Arashiyama%2C_Kyoto%2C_Japan.jpg/1280px-Bamboo_Forest%2C_Arashiyama%2C_Kyoto%2C_Japan.jpg)
+*京都嵐山竹林｜照片：Basile Morin，CC BY-SA 4.0（Wikimedia Commons）*
 團體行程最忌諱每天拉車五小時、景點打卡十分鐘。好的節奏是每天一到兩個重點景點、留自由活動與休息時間、晚餐不要太晚、住宿連泊減少打包。長輩多的團早餐晚一點、步行距離控制；年輕團可加夜間活動與購物。領隊經驗很重要：集合時間、廁所點、拍照點、雨天備案，都要在行程中預先想好。客製包團的優勢就是節奏可以依團員調整，不必跟陌生團體擠行程。
 
 ## 樂活旅遊的團體服務

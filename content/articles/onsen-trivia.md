@@ -13,6 +13,9 @@ tour_url: "https://www.lohastravel.com.tw/travel_content.html?HNA05JX270316CW"
 冬天戶外溫度低，進入熱湯時血管擴張、血液循環加快，肌肉緊繃感慢慢鬆開；起身接觸冷空氣，皮膚收縮、精神清醒，來回交替像幫身體做溫和的循環訓練。這也是為什麼泡完溫泉常覺得肩頸鬆了、睡眠變好。去過雪國溫泉的人常說，最療癒的不是一直泡，而是泡一會兒、坐在池邊看雪、再泡回去的節奏。記得補充水分，泡湯出汗比想像中多，頭暈就立刻起身休息。
 
 ## 蒸氣與雪景：感官的安靜
+
+![雪國露天溫泉](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Tsurunoyu_onsen_rotenburo.JPG/1280px-Tsurunoyu_onsen_rotenburo.JPG)
+*雪國露天溫泉｜照片：Markmark28，CC BY-SA 3.0（Wikimedia Commons）*
 溫泉蒸氣在冷空氣中特別明顯，白霧緩緩上升，視線變柔和，聲音也被雪吸收，世界安靜下來。露天風呂看雪、看山、看星星，是日本溫泉旅館最珍貴的體驗。銀山溫泉、黑川溫泉、草津、箱根等溫泉地，冬天景色各有特色：有的木造旅館點燈、有的溪流蒸氣、有的雪山環繞。拍照要注意：浴場內禁止攝影，風景照在溫泉街或旅館公共區域拍就好，尊重他人隱私。
 
 ## 溫泉的種類與泉質
@@ -35,9 +38,15 @@ tour_url: "https://www.lohastravel.com.tw/travel_content.html?HNA05JX270316CW"
 長輩、高血壓、心臟病患者泡湯要特別小心，水溫不要太高、時間不要太長，有不適立刻起身。冬天溫差大，泡完立刻吹冷風容易著涼，擦乾穿暖再出門。
 
 ## 台灣溫泉小旅行
+
+![北投地熱谷](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Thermal_Valley_in_Beitou.jpg/1280px-Thermal_Valley_in_Beitou.jpg)
+*北投地熱谷｜照片：GiveMeMollusks，CC0（Wikimedia Commons）*
 不想出國，台灣冬天泡湯也很幸福：北投硫磺泉與地熱谷、礁溪碳酸泉與溫泉魚、烏來山林溫泉、關子嶺泥漿溫泉、谷關溫泉與山景。週末一日或兩天一夜，搭配老街美食，就是很好的放空行程。去過北投的人推薦傍晚散步地熱谷、溫泉博物館，再泡湯吃拉麵，節奏剛剛好。
 
 ## 日本雪國溫泉推薦方向
+
+![銀山溫泉足湯夜景](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ginzan_Onsen_Ashiyu_night_view.jpg/1280px-Ginzan_Onsen_Ashiyu_night_view.jpg)
+*銀山溫泉足湯夜景｜照片：さかおり，CC BY-SA 4.0（Wikimedia Commons）*
 想體驗雪中露天風呂，東北銀山溫泉、九州黑川溫泉、關西有馬溫泉都是經典。跟團行程住溫泉旅館時，晚餐與泡湯時間要配合旅館安排，建議晚餐前泡一次、睡前再泡一次，感受不同光線與氣氛。文末對應行程是東北雪國五日，含銀山溫泉與樹冰，是冬天泡湯的代表路線。
 
 ## 常見問題 FAQ

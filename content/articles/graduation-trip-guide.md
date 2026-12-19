@@ -7,6 +7,9 @@ tour_url: "https://www.lohastravel.com.tw/"
 畢業旅行是一生一次的同學回憶：一起搭飛機、一起迷路、一起在雪地打滾、一起吃到撐，這些畫面畢業後會想很多年。選目的地先看預算與季節，冬天日本雪國與溫泉、韓國首爾釜山、泰國清邁曼谷，都是大學生熱門選擇。這篇從目的地比較、預算規劃、行程安排、包團好處到樂活旅遊（樂活旅行社）的畢旅服務，幫畢業生把這趟旅行規劃得好玩又不爆預算。去過畢旅的人常說，最後記得的不是去了幾個景點，而是和誰一起、發生了什麼好笑的事，所以行程要留時間給彼此，而不是塞滿打卡。
 
 ## 熱門目的地比較
+
+![京都八坂通](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg/1280px-Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg)
+*京都八坂通｜照片：Basile Morin，CC BY-SA 4.0（Wikimedia Commons）*
 **日本**：冬天雪國溫泉、草莓螃蟹、購物藥妝，品質穩定、食物好吃，預算中高。九州、關西、東北、北海道各有特色，第一次出國最安心。
 **韓國**：首爾購物美食、釜山海景、濟州島自然，飛行時間短、預算中等，追星與美妝行程受歡迎。
 **泰國**：曼谷購物夜市、清邁古城大象、芭達雅海島，預算親民、食物酸辣過癮，適合想玩水與夜生活的大學生。
@@ -28,6 +31,9 @@ tour_url: "https://www.lohastravel.com.tw/"
 自由行彈性大，但人數多時訂房訂票、交通接駁、餐廳訂位全要自己處理，主辦同學會累到沒玩到。畢旅包團由旅行社處理航班、住宿、遊覽車、門票與領隊，景點餐食可客製，省去自己訂票訂房的麻煩，價格因團體採購常比自由行划算。樂活旅遊（樂活旅行社）是畢旅與員工旅遊專家，提供大學生專屬高 CP 行程，吃好住好玩滿，主辦人只要負責揪人與投票，其餘交給專業。
 
 ## 季節推薦
+
+![沖繩海灘](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Okinawa_beach_2.jpg/1280px-Okinawa_beach_2.jpg)
+*沖繩海灘｜照片：VKaeru，CC BY-SA 3.0（Wikimedia Commons）*
 冬天日本雪國、韓國滑雪、泰國避寒；春天日本櫻花、韓國櫻花；夏天海島、北海道花田；秋天日本紅葉、韓國楓葉。畢業季多在六月，暑假出發熱門，提早規劃避開人潮與高價；寒假出發則適合雪國與溫泉。先確認學校畢業時程與同學打工、實習安排，日期越早定越好。
 
 ## 主辦人實用提醒

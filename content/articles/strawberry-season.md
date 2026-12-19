@@ -11,6 +11,9 @@ tour_url: "https://www.lohastravel.com.tw/travel_content.html?KMJ05JX270117WE"
 日本草莓甜，關鍵在品種改良與栽培管理。溫室控制溫度與日照，果實慢慢成熟累積糖分；農家控制水分與肥料，讓甜度集中；採收時機精準，紅透才摘，不像長途運輸需要提早採收。日本國內消費市場重視外觀與甜度，草莓被當成高級水果送禮，價格雖高，品質也穩定。去過採果園的人常說，現摘草莓香氣最濃，咬下去汁水與甜味同時爆開，和冷藏幾天的草莓完全不同。
 
 ## 代表品種一次認識
+
+![福岡甘王草莓](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Sembikiya_The_Amaou_%28Ama-oh%29_Strawberry_%284291003170%29.jpg/1280px-Sembikiya_The_Amaou_%28Ama-oh%29_Strawberry_%284291003170%29.jpg)
+*福岡甘王草莓｜照片：Yusuke Kawasaki，CC BY 2.0（Wikimedia Commons）*
 - **甘王（あまおう）**：福岡代表品種，果粒大、甜度高、汁多，名字有紅、圓、大、美味之意，是九州草莓代名詞。
 - **紅臉頰（紅ほっぺ）**：靜岡等地常見，甜中帶酸、香氣足，果形漂亮。
 - **淡雪（淡雪）**：淡粉紅色果皮，外觀夢幻，甜味溫和，拍照特別好看。
@@ -23,9 +26,15 @@ tour_url: "https://www.lohastravel.com.tw/travel_content.html?KMJ05JX270117WE"
 日本草莓主要產季是冬天到春天，約 12 月到 5 月，1 到 3 月品質與數量最穩定。冬天去日本，超市、百貨地下街、甜點店到處是草莓：草莓大福、草莓蛋糕、草莓聖代、草莓三明治，都是季節限定。旅人經驗：百貨地下街草莓品質好但價格高，超市晚間折扣划算，採果園現摘最新鮮。買回飯店吃記得輕放，草莓嬌貴，壓到很快出水。
 
 ## 採果怎麼玩：禮儀與技巧
+
+![溫室草莓採果](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Strawberry_greenhouse_at_a_pick-your-own_farm%2C_near_Den_Burg%2C_Texel%2C_2022.jpg/1280px-Strawberry_greenhouse_at_a_pick-your-own_farm%2C_near_Den_Burg%2C_Texel%2C_2022.jpg)
+*溫室草莓採果｜照片：DimiTalen，CC0（Wikimedia Commons）*
 採果園通常限時吃到飽或秤重購買，入園前領隊或農園會說明規則。挑草莓看三點：全紅無白肩、蒂頭翠綠、香氣濃。摘的時候輕輕扭轉或剪下，不要拉扯植株，不要踩進草莓畦，不要摘了不吃浪費。先拍照再吃，或邊吃邊拍，時間管理很重要；很多人前十分鐘拍照，後面吃太趕。腸胃敏感的人適量，草莓雖甜，吃太多一樣不舒服。帶濕紙巾擦手，穿不怕沾汁的衣服，小孩圍兜很好用。
 
 ## 草莓甜點地圖
+
+![草莓蛋糕](https://upload.wikimedia.org/wikipedia/commons/3/3f/Strawberry_cake_-_Flickr_-_Kanko.jpg)
+*草莓蛋糕｜照片：Kanko*，CC BY 2.0（Wikimedia Commons）*
 去日本冬天旅行，草莓甜點不要錯過：便利商店草莓三明治與布丁、百貨地下街草莓蛋糕、咖啡館草莓聖代、和菓子店草莓大福。福岡、熊本、京都、大阪都有名店，排隊熱門店建議早去。旅人提醒甜點熱量不低，草莓採果當天甜點適量，留胃給晚餐與溫泉旅館料理。
 
 ## 九州與關西草莓行程

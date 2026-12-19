@@ -8,17 +8,29 @@ summary: "山上雲海、溫泉小鎮、海邊小鎮、老街散步，台灣冬�
 > 圖片來源：[陽明山雲海，攝影 Wildeagle z（Unsplash）](https://unsplash.com/photos/a-view-of-a-mountain-range-covered-in-clouds-xQLF2p80cAc)
 
 ## A 山上雲海派：陽明山、阿里山、合歡山
+
+![阿里山日出](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sunrise_in_Alishan.jpg/1280px-Sunrise_in_Alishan.jpg)
+*阿里山日出｜照片：Dquai，CC BY-SA 4.0（Wikimedia Commons）*
 冬天是雲海季節，清晨與傍晚溫差大，山谷雲霧翻湧，像白色海洋。陽明山離台北近，擎天崗草原、竹子湖、小油坑硫磺煙，半天就能放空；去過的人建議清晨上山，人少、雲海機會高，山上比市區冷很多，防風外套必備。阿里山雲海、日出、森林鐵道是經典，冬天櫻花季前人潮較少，住一晚看日出最完整。合歡山高山景色壯麗，冬天可能下雪，路況與保暖要特別注意，沒有雪鏈與經驗不要貿然上山。山上放空的重點是早起與保暖，熱茶與暖暖包是最佳夥伴。
 
 ## B 溫泉小鎮派：北投、礁溪、烏來、關子嶺
+
+![礁溪溫泉](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Jiaoxi_Hot_Spring_stele_at_Jiaoxi_Hot_Spring_Square_20200711.jpg/1280px-Jiaoxi_Hot_Spring_stele_at_Jiaoxi_Hot_Spring_Square_20200711.jpg)
+*礁溪溫泉｜照片：Solomon203，CC BY-SA 4.0（Wikimedia Commons）*
 溫泉是台灣冬天放空的王道。北投有地熱谷蒸氣、溫泉博物館、老街與拉麵，捷運就能到，是台北人最方便的溫泉小旅行；傍晚散步地熱谷再泡湯，節奏剛好。礁溪碳酸泉泡完皮膚滑滑，溫泉魚、蔥油餅、奕順軒伴手禮，適合親子與情侶。烏來山林溫泉、瀑布與老街原住民美食，空氣清新。關子嶺泥漿溫泉全台少見，泡完皮膚細緻，搭配甕缸雞是台南山區經典。旅人提醒：泡湯前後補水，酒後不要泡，長輩水溫時間要控制。
 
 > 圖片來源：北投地熱谷，CC0（Wikimedia Commons）。
 
 ## C 海邊小鎮派：東北角、恆春、台東
+
+![墾丁海岸](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hengchun-Township_Taiwan_Cape-Maobitou-02.jpg/1280px-Hengchun-Township_Taiwan_Cape-Maobitou-02.jpg)
+*墾丁海岸｜照片：CEphoto, Uwe Aranas，CC BY-SA 4.0（Wikimedia Commons）*
 冬天海邊人少，海風強、浪花白，反而有一種孤獨的美。東北角鼻頭角步道、陰陽海、九份山城，冬天霧氣與海景交織，像電影場景；去過的人說冬天九份要穿防風防水外套，雨霧說來就來。恆春半島冬天落山風強，但陽光多、氣溫暖，墾丁大街以外，後壁湖、佳樂水、滿州小鎮更安靜。台東海岸都蘭、東河、金樽，冬天太平洋顏色深邃，適合開車慢慢走、咖啡館發呆。海邊放空注意風大浪大，不要靠近危險礁岩，拍照安全第一。
 
 ## D 老街散步派：大稻埕、鹿港、安平、九份
+
+![九份阿妹茶樓](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg/1280px-A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg)
+*九份阿妹茶樓｜照片：Another Believer，CC BY-SA 4.0（Wikimedia Commons）*
 老街是冬天散步吃小吃的最佳場景。大稻埕迪化街年貨、南北貨、咖啡館與河岸夕陽，台北半日放空首選；鹿港老街、天后宮、麵線糊、牛舌餅，中部經典；安平古堡、老街蝦捲、豆花，台南慢生活；九份山城茶館、芋圓、霧中燈火，冬天最有氣氛。去過的人經驗：老街不要假日中午去，清晨或傍晚人少光線好；小吃分著吃，才能吃多樣；伴手禮最後再買，提著逛很累。
 
 ## 台灣冬天放空行程範例

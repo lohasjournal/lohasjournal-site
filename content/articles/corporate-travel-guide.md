@@ -15,12 +15,18 @@ tour_url: "https://www.lohastravel.com.tw/"
 先確認類型與目的，預算與行程設計才有方向。
 
 ## 目的地與天數建議
+
+![京都祇園老街](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Wooden_and_bamboo_facades_of_dwellings_with_sudare_in_a_cobbled_street_of_Gion%2C_perspective_effect_with_vanishing_point%2C_Kyoto%2C_Japan.jpg/1280px-Wooden_and_bamboo_facades_of_dwellings_with_sudare_in_a_cobbled_street_of_Gion%2C_perspective_effect_with_vanishing_point%2C_Kyoto%2C_Japan.jpg)
+*京都祇園老街｜照片：Wikimedia Commons，CC BY-SA 4.0（Wikimedia Commons）*
 國內員工旅遊適合天數短、人數多、長輩員工多的公司，花東、阿里山、日月潭、墾丁、宜蘭都是經典，遊覽車或火車接駁方便。國外員工旅遊日本、韓國、泰國最熱門，飛行時間短、食物接受度高；預算充足可選歐洲、紐澳、郵輪河輪，獎勵感強。天數建議國內兩到三天、國外四到五天，太短員工覺得趕，太長公司營運受影響。季節避開連假人潮，淡季出發價格與品質都更好。
 
 ## 預算與核銷注意事項
 企業旅遊預算包括交通、住宿、餐食、活動、領隊導遊、保險與雜費。人資主辦最在意核銷：發票抬頭、統編、費用明細、每人金額上限，要在提案階段就確認。樂活旅遊提案時會依公司核銷需求調整報價格式，讓財務好處理。去過的主辦人提醒：預算要留彈性，臨時人數增減、房型調整、餐食升級都可能發生；員工自費項目與公司負擔項目先講清楚，避免現場爭議。眷屬參加規則、請假方式、保險範圍，也要行前公告。
 
 ## 行程設計重點
+
+![黑川溫泉街](https://upload.wikimedia.org/wikipedia/commons/4/42/Kurokawa_Onsen_-%E6%B8%A9%E6%B3%89%E8%A1%97.jpg)
+*黑川溫泉街｜照片：hiroooooki，CC BY 2.0（Wikimedia Commons）*
 員工旅遊行程不要排太滿：每天一到兩個重點、留自由活動、晚餐聚會氣氛好、住宿連泊減少打包。安排一場公司晚宴或頒獎，凝聚效果最好；自由活動讓員工購物、按摩、睡到自然醒，滿意度立刻提升。長輩員工與年輕員工需求不同，步行距離、早餐時間、夜間活動都要平衡。領隊專業度關鍵：集合管理、突發狀況處理、餐食與房間協調，都靠領隊經驗。
 
 ## 樂活旅遊的企業服務
