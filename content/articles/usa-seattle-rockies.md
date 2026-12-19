@@ -1,5 +1,6 @@
 ---
 title: "美加雙城10日：西雅圖、溫哥華與洛磯山脈雪國"
+date: "2026-12-19"
 category: "樂活提案"
 summary: "西雅圖咖啡香、溫哥華史丹利公園、洛磯山脈國家公園與班夫硫磺山纜車，冬天美加西深度攻略。"
 cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1_lake_louise_pano_2019.jpg/1280px-1_lake_louise_pano_2019.jpg"

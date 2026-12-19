@@ -1,5 +1,6 @@
 ---
 title: "澎湖3日北環西嶼：跨海大橋、二崁古厝與摩西分海"
+date: "2026-12-19"
 category: "樂活提案"
 summary: "澎湖跨海大橋、大菓葉玄武岩、二崁古厝、奎壁山摩西分海與馬公天后宮，菊島北環與西嶼深度攻略。"
 cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Penghu_Great_Bridge_20150619.jpg/1280px-Penghu_Great_Bridge_20150619.jpg"

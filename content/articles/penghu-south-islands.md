@@ -1,5 +1,6 @@
 ---
 title: "澎湖南海跳島：七美雙心石滬、望安與吉貝沙尾"
+date: "2026-12-19"
 category: "樂活提案"
 summary: "七美雙心石滬、望安綠蠵龜與花宅古厝、吉貝沙尾與水上活動，澎湖離島跳島深度攻略。"
 cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Double-Heart_of_Stacked_Stones_20150721.jpg/1280px-Double-Heart_of_Stacked_Stones_20150721.jpg"

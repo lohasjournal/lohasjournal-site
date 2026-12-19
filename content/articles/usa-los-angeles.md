@@ -1,5 +1,6 @@
 ---
 title: "洛杉磯漫遊7日：聖塔莫尼卡、好萊塢與棕櫚泉高空纜車"
+date: "2026-12-19"
 category: "樂活提案"
 summary: "跟團半自助走洛杉磯：聖塔莫尼卡海邊、好萊塢星光大道、葛瑞菲斯天文台與棕櫚泉旋轉纜車，加州陽光深度攻略。"
 cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Santa_Monica_Pier_Sunset.jpg/1280px-Santa_Monica_Pier_Sunset.jpg"
