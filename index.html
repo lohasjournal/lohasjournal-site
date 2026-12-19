@@ -131,17 +131,34 @@ section{padding:52px 0 8px}
   font-weight:900;font-size:1.25rem;background:linear-gradient(transparent,rgba(5,20,17,.82))}
 .dest small{display:block;font-family:"Noto Sans TC",sans-serif;font-weight:400;font-size:.8rem;color:#d8e6e0}
 
-/* Instagram：只保留前往粉專的連結，不在站內呈現影片 */
+/* 臉書粉專影片：官方嵌入播放器，卡片式排版避免 IG 嵌入時的擁擠感 */
+.fb-videos{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.fb-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column}
+.fb-frame{position:relative;aspect-ratio:9/16;background:var(--sand)}
+.fb-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.fb-card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.fb-card-body b{font-family:"Noto Serif TC",serif;font-size:1.02rem;line-height:1.6}
+.fb-card-body a{margin-top:auto;color:var(--teal);font-weight:700;font-size:.92rem;padding:6px 0}
+@media(max-width:900px){.fb-videos{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){
+  .fb-videos{grid-template-columns:1fr;gap:30px}
+  .fb-card{max-width:420px;width:100%;margin:0 auto}
+}
+
+/* 社群連結列：前往 IG 與臉書粉專的連結 */
 .ig-strip{display:flex;align-items:center;gap:18px;flex-wrap:wrap;
   background:var(--surface);border:1px solid var(--line);border-radius:16px;
   padding:22px clamp(20px,4vw,32px)}
-.ig-strip-icon{width:48px;height:48px;flex:none;border-radius:50%;
-  background:var(--sand);color:var(--teal);display:grid;place-items:center}
+.ig-strip-icon{height:48px;flex:none;border-radius:999px;padding:0 16px;
+  background:var(--sand);color:var(--teal);display:flex;align-items:center;gap:10px}
 .ig-strip-icon .ig-icon{width:1.45rem;height:1.45rem}
 .ig-strip-text{flex:1;min-width:min(220px,100%)}
 .ig-strip-text b{font-family:"Noto Serif TC",serif;font-size:1.15rem}
 .ig-strip-text span{display:block;color:var(--muted);font-size:.92rem;line-height:1.7}
-.ig-strip .btn{margin-left:auto;flex:none}
+.ig-strip-btns{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.btn.outline{background:var(--surface);border:1px solid var(--teal);color:var(--teal-deep)}
+.btn.outline:hover{background:var(--sand);filter:none}
 .ig-icon{width:1.15em;height:1.15em;flex:none}
 .nav-ig{margin-left:6px;border:1px solid var(--line);color:var(--ink)!important;background:var(--surface)}
 .nav-ig:hover{border-color:var(--teal);color:var(--teal)!important;background:var(--sand)!important}
@@ -150,7 +167,8 @@ section{padding:52px 0 8px}
   .nav-ig .ig-full{display:none}
   .nav-ig .ig-short{display:inline}
   .ig-strip{gap:16px;padding:24px 22px}
-  .ig-strip .btn{margin-left:0}
+  .ig-strip-btns{margin-left:0;width:100%}
+  .ig-strip-btns .btn{flex:1;justify-content:center;white-space:nowrap}
 }
 
 /* about strip + footer */
@@ -310,6 +328,7 @@ table.info th{width:9.5em;color:var(--teal);font-weight:700;white-space:nowrap}
       <a href="#/about">關於樂活</a>
       <a href="https://www.lohastravel.com.tw/" target="_blank" rel="noopener">樂活旅遊官網 ↗</a>
       <a href="https://www.instagram.com/lohastravel/" target="_blank" rel="noopener">Instagram @lohastravel ↗</a>
+      <a href="https://www.facebook.com/lohastour/?locale=zh_TW" target="_blank" rel="noopener">Facebook 樂活旅遊 ↗</a>
       <a href="https://lin.ee/6aOLpVT" target="_blank" rel="noopener">LINE 諮詢 ↗</a>
     </nav>
   </div>
@@ -324,6 +343,7 @@ var SITE_NAME = "樂活旅行社 - 旅人誌";
 var OFFICIAL = "https://www.lohastravel.com.tw/";
 var LINE_URL = "https://lin.ee/6aOLpVT";
 var IG_URL = "https://www.instagram.com/lohastravel/";
+var FB_URL = "https://www.facebook.com/lohastour/?locale=zh_TW";
 
 var CATS = [
   {id:"destinations", name:"目的地指南", desc:"按地區認識一個地方：怎麼去、看什麼、什麼季節最對味。"},
@@ -836,14 +856,46 @@ function cardsHtml(list,seed){
   return list.map(function(a){return card(a,uniq(a.img,a.alt,a.credit));}).join('');
 }
 
-/* Instagram 連結列：只保留前往粉專的連結，影片不在站內呈現。 */
+/* 臉書粉專最新影片（2026-12-19 查證 @lohastour 影片分頁前三支）：
+   用官方 plugins/video.php 嵌入播放，卡片下方保留原文連結，
+   嵌入被擋的環境也能點去臉書看。IG 影片不在站內呈現，只留連結。 */
+var FB_VIDEOS=[
+  {title:"北法：城堡、藝術與海岸的總和",
+   url:"https://www.facebook.com/reel/1832916877978650/"},
+  {title:"西澳：一場把所有顏色都收進眼睛裡的旅行",
+   url:"https://www.facebook.com/lohastour/videos/%E8%A5%BF%E6%BE%B3%E6%98%AF%E4%B8%80%E5%A0%B4%E6%8A%8A%E6%89%80%E6%9C%89%E9%A1%8F%E8%89%B2%E9%83%BD%E6%94%B6%E9%80%B2%E7%9C%BC%E7%9D%9B%E8%A3%A1%E7%9A%84%E6%97%85%E8%A1%8C%E5%BE%9E%E7%8F%80%E6%96%AF%E5%87%BA%E7%99%BC%E4%B8%80%E8%B7%AF%E5%BE%80%E5%8D%97%E5%BE%80%E5%8C%97%E4%BD%A0%E6%9C%83%E9%81%87%E8%A6%8B%E5%BB%B6%E4%BC%B8%E9%80%B2%E5%8D%B0%E5%BA%A6%E6%B4%8B%E7%9A%84%E5%B7%B4%E7%91%9F%E9%A0%93%E6%A3%A7%E6%A9%8B%E5%B0%8F%E7%81%AB%E8%BB%8A%E8%97%8D%E5%BE%97%E5%83%8F%E6%BF%BE%E9%8F%A1%E7%9A%84%E5%85%8B%E5%8B%9E%E7%A6%8F%E5%BE%B7%E8%88%B9%E5%B1%8B%E4%B9%9C%E6%9C%83%E5%9C%A8%E7%BE%85%E7%89%B9%E5%B0%8B%E5%B3%B6%E8%A2%8B%E9%BC%A0%E5%BE%AE%E7%AC%91%E7%9A%84%E7%9F%AD%E5%B0%BE%E7%9F%AE%E8%A2%8B%E9%BC%A0qu/3395703017276249/"},
+  {title:"關東：從東京出發，風景比你想像中更遼闊",
+   url:"https://www.facebook.com/reel/1772778140502920/"}
+];
+function fbVideoSection(){
+  var cards=FB_VIDEOS.map(function(v){
+    var embed="https://www.facebook.com/plugins/video.php?href="+encodeURIComponent(v.url)
+      +"&show_text=false&width=560";
+    return '<div class="fb-card"><div class="fb-frame">'
+      +'<iframe src="'+esc(embed)+'" title="'+esc(v.title)+'" loading="lazy" scrolling="no" '
+      +'sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" '
+      +'referrerpolicy="no-referrer" allowfullscreen></iframe></div>'
+      +'<div class="fb-card-body"><b>'+esc(v.title)+'</b>'
+      +'<a href="'+esc(v.url)+'" target="_blank" rel="noopener">在臉書看這支影片 ↗</a></div></div>';
+  }).join('');
+  return '<section><div class="wrap"><div class="sec-head"><h2>樂活臉書最新影片</h2>'
+    +'<p>粉絲團的旅行短片，在這裡就能看</p>'
+    +'<a href="'+FB_URL+'" target="_blank" rel="noopener">前往粉絲團 →</a></div>'
+    +'<div class="fb-videos">'+cards+'</div></div></section>';
+}
+
+/* 社群連結列：前往 IG 與臉書粉專的連結。 */
 function igSection(){
-  var icon='<svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none"/></svg>';
+  var igIcon='<svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none"/></svg>';
+  var fbIcon='<svg class="ig-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>';
   return '<section><div class="wrap"><div class="ig-strip">'
-    +'<div class="ig-strip-icon">'+icon+'</div>'
-    +'<div class="ig-strip-text"><b>樂活旅遊 Instagram</b>'
-    +'<span>@lohastravel・最新影片與貼文，都在 Instagram 看</span></div>'
-    +'<a class="btn teal" href="'+IG_URL+'" target="_blank" rel="noopener">前往樂活 IG ↗</a>'
+    +'<div class="ig-strip-icon">'+igIcon+fbIcon+'</div>'
+    +'<div class="ig-strip-text"><b>樂活旅遊 Instagram 與臉書</b>'
+    +'<span>@lohastravel・最新影片、貼文與旅遊資訊，都在社群看</span></div>'
+    +'<div class="ig-strip-btns">'
+    +'<a class="btn teal" href="'+IG_URL+'" target="_blank" rel="noopener" aria-label="樂活旅遊 Instagram @lohastravel">前往樂活 IG ↗</a>'
+    +'<a class="btn outline" href="'+FB_URL+'" target="_blank" rel="noopener" aria-label="樂活旅遊 Facebook 粉絲團">前往樂活臉書 ↗</a>'
+    +'</div>'
     +'</div></div></section>';
 }
 
@@ -924,6 +976,7 @@ function home(){
       }).join('')
     +'</div></div></section>';
 
+  h+=fbVideoSection();
   h+=igSection();
 
   h+='<section style="padding-bottom:8px"><div class="wrap"><div class="about-strip"><div>'
