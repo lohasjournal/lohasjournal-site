@@ -2,6 +2,7 @@
 title: "義大利13日：威尼斯夜宿、佛羅倫斯、羅馬與卡布里島，夢幻環遊"
 category: "樂活提案"
 summary: "夜宿威尼斯島上、佛羅倫斯文藝復興、羅馬競技場、梵蒂岡、天空之城、比薩斜塔與卡布里島藍洞，義大利13日景點深度介紹與旅人經驗。"
+cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Grand_Canal_Santa_Maria_della_Salute_Vaporetto_Gondola_Venice_01.jpg/1280px-Grand_Canal_Santa_Maria_della_Salute_Vaporetto_Gondola_Venice_01.jpg"
 tour_code: "ITY13BR270117LW"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?ITY13BR270117LW"
 ---

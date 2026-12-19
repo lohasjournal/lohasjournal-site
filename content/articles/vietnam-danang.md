@@ -2,6 +2,7 @@
 title: "中越峴港6日：黃金佛手橋、會安燈籠古鎮與峰牙洞，中越四城一次玩透"
 category: "樂活提案"
 summary: "巴拿山黃金橋、會安古鎮、順化皇城、峰牙洞觀光船與峴港海鮮饗宴，樂活旅遊中越峴港6日景點深度介紹與旅人經驗。"
+cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Golden_Bridge_at_Ba_Na_Hills_20250718.jpg/1280px-Golden_Bridge_at_Ba_Na_Hills_20250718.jpg"
 tour_code: "DAD06VU270305CK"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?DAD06VU270305CK"
 ---

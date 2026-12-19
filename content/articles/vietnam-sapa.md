@@ -2,6 +2,7 @@
 title: "北越沙壩5日：雲霧梯田、番西邦峰與法式山城，越南最涼爽的仙境"
 category: "樂活提案"
 summary: "沙壩梯田、番西邦纜車、龍雲玻璃橋、貓貓村與河內還劍湖，樂活旅遊北越沙壩5日景點深度介紹與旅人經驗。"
+cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rice_terraces_in_Sapa%2C_Vietnam.jpg/1280px-Rice_terraces_in_Sapa%2C_Vietnam.jpg"
 tour_code: "HAN05JX261230A"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?HAN05JX261230A"
 ---

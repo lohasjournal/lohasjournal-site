@@ -2,6 +2,7 @@
 title: "清邁清萊雙城6日：白廟、金三角、大象保育營與泰北慢旅"
 category: "樂活提案"
 summary: "清萊白廟、金三角遊船、清邁雙龍寺、大象保育營與泰式料理教學，泰北慢旅六天，景點深度介紹與旅人經驗。"
+cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/20171106_Wat_Phra_That_Doi_Suthep_0103_DxO.jpg/1280px-20171106_Wat_Phra_That_Doi_Suthep_0103_DxO.jpg"
 tour_code: "CNX06FD270216S"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?CNX06FD270216S"
 ---

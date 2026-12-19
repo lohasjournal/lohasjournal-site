@@ -2,6 +2,7 @@
 title: "瑞士雙峰10日：馬特洪峰、白朗峰與冰河列車路線，歐洲山岳的經典"
 category: "樂活提案"
 summary: "馬特洪峰高納葛拉特登山火車、白朗峰南針峰纜車、冰河列車路線國鐵、聖加侖修道院與西庸古堡，瑞士10日景點深度介紹與旅人經驗。"
+cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterhorn%2C_March_2019_%2801%29.jpg/1280px-Matterhorn%2C_March_2019_%2801%29.jpg"
 tour_code: "SWS10BR270113PAK"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?SWS10BR270113PAK"
 ---

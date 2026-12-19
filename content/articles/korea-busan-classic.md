@@ -2,6 +2,7 @@
 title: "釜山5日：海東龍宮寺、天空膠囊列車、甘川洞與樂天世界，海港城市的冬天"
 category: "樂活提案"
 summary: "不走人蔘保肝的經典釜山五日：海東龍宮寺、青沙浦天空步道、海雲台夜市、甘川洞文化村與烤貝吃到飽，景點深度介紹與旅人經驗。"
+cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Haedong_Yonggungsa_Temple_near_Busan.jpg/1280px-Haedong_Yonggungsa_Temple_near_Busan.jpg"
 tour_code: "PUS05BX270101J"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?PUS05BX270101J"
 ---

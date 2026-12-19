@@ -2,6 +2,7 @@
 title: "曼谷芭達雅5日：黎明寺、遊艇派對、夜市與泰式按摩的浪漫假期"
 category: "樂活提案"
 summary: "曼谷喬德夜市、黎明寺、芭達雅遊艇DJ派對與泰式按摩，第一次去泰國最熱鬧也最放鬆的五天，景點深度介紹與旅人經驗。"
+cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Jodd_Fairs_DanNeramit_2023-05-03.jpg/1280px-Jodd_Fairs_DanNeramit_2023-05-03.jpg"
 tour_code: "BKK05JX270113LB"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?BKK05JX270113LB"
 ---

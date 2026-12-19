@@ -2,6 +2,7 @@
 title: "濟州5日：史努比庭園、羊駝牧場、亂打秀與烤白帶魚，藍調時光的海島假期"
 category: "樂活提案"
 summary: "不進人蔘保肝的濟州五日：史努比庭園、雪綠茶博物館、漢潭海岸咖啡街、漢拏樹木園夜市與黑豬肉，景點深度介紹與旅人經驗。"
+cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Osulloc_Tea_Museum_%26_Fields%2C_Jeju.jpg/1280px-Osulloc_Tea_Museum_%26_Fields%2C_Jeju.jpg"
 tour_code: "CJU05ZE270120WG"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?CJU05ZE270120WG"
 ---
