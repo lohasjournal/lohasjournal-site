@@ -2,6 +2,7 @@
 title: "九州 5 日：黑川溫泉街、湯布院、柳川遊船與草莓螃蟹的冬天"
 category: "樂活提案"
 summary: "黑川溫泉、湯布院金鱗湖、柳川遊船、熊本草莓採果與螃蟹吃到飽，九州冬天深度攻略。"
+cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kurokawa-Onsen_Light-up.jpg/1280px-Kurokawa-Onsen_Light-up.jpg"
 tour_code: "KMJ05JX270117WE"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?KMJ05JX270117WE"
 ---
