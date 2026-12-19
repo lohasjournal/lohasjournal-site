@@ -534,8 +534,9 @@ var FIG_BY_SLUG={
   "group-travel-guide":[["目的地怎麼選","sakura"]],
   "graduation-trip-guide":[["熱門目的地","fujiTrain"]],
   "corporate-travel-guide":[["目的地與天數","kenting"]],
-  /* 大象圖已由後台內文放在大象保育營段落；藍廟段落補使用者提供的藍廟圖 */
-  "thailand-chiangmai-chiangrai":[["藍廟","blueTemple"]]
+  /* 使用者指定：大象圖同時作封面與大象保育營段落圖（後台內文若缺圖，
+     由此注入補上，不被封面去重移除）；藍廟段落用使用者提供的藍廟圖 */
+  "thailand-chiangmai-chiangrai":[["大象保育營","elephants"],["藍廟","blueTemple"]]
 };
 /* 圖片去重鍵：取檔名正規化（去 query、Wikimedia 縮圖的「1280px-」前綴），
    本機檔若是某張 Wikimedia 原圖的下載版，視為同一張照片。 */
@@ -589,14 +590,18 @@ function injectFigures(html,slug,coverImg){
   figs.forEach(function(f){
     var ph=PHOTOS[f[1]]; if(!ph) return;
     var k=imgKey(ph.img);
-    if(seen[k]) return; /* 封面或內文已用過這張圖 */
+    /* 封面或內文已用過這張圖就不再注入；唯一例外是使用者指定的
+       大象圖：封面已用、但內文段落還沒有時，仍要補進段落 */
+    var inBody=imgSrcs(html).some(function(s){return imgKey(s)===k;});
+    var repeatOk=k===imgKey(coverImg)&&COVER_REPEAT_OK[k]&&!inBody;
+    if(seen[k]&&!repeatOk) return;
     var m=new RegExp("<h[23]>[^<]*"+f[0]+"[^<]*</h[23]>").exec(html);
     if(!m) return;
     var headEnd=m.index+m[0].length;
     var rest=html.slice(headEnd);
     var next=rest.search(/<h[23]>/);
     var section=next>=0?rest.slice(0,next):rest;
-    if(section.indexOf("<img")>=0) return; /* 該段已有配圖，保留原圖一張即可 */
+    if(section.indexOf("<img")>=0&&!repeatOk) return; /* 該段已有配圖，保留原圖一張即可 */
     var fig='<figure><img src="'+ph.img+'" alt="'+esc(ph.alt)+'" loading="lazy">'
       +'<figcaption>'+esc(ph.credit)+'</figcaption></figure>';
     var p=rest.match(/^<p>[\s\S]*?<\/p>/);
@@ -901,10 +906,16 @@ function safeUrl(u,isImg){
   return "";
 }
 function resolveCover(cover,cat,slug){
+  /* 使用者指定封面優先於後台欄位：東北雪國（同時是首頁主視覺）
+     固定用付費素材紅衣旅人銀山溫泉圖，不可被後台的 Wikimedia
+     銀山圖蓋掉；清邁清萊固定用使用者提供的大象圖 */
+  if(slug==="tohoku-ginzan") return PHOTOS.ginzan;
+  if(slug==="thailand-chiangmai-chiangrai") return PHOTOS.elephants;
   var u=safeUrl(cover,true);
-  /* 清邁大象封面：後台指定 chiangmai-elephants.jpg 時改用本站同圖副本，
+  /* 後台指定大象圖／Wikimedia 銀山圖時改用本站同圖副本，
      alt 與圖說一併補齊，顯示不依賴外部主機 */
   if(u&&imgKey(u)==="chiangmai-elephants.jpg") return PHOTOS.elephants;
+  if(u&&imgKey(u)==="night_in_ginzan_onsen_town_january_2022_a.jpg") return PHOTOS.ginzan;
   if(u) return {img:u,alt:"",credit:""};
   var mapped=PHOTOS[COVER_BY_SLUG[slug]];
   if(mapped) return mapped;
@@ -1060,6 +1071,19 @@ function plainText(md){
     .replace(/[#>*`~_-]{1,}/g," ")
     .replace(/\s+/g," ").trim();
 }
+/* 內文圖正規化：使用者提供的付費素材（銀山紅衣旅人、大象、藍廟）
+   一律改用本站副本，後台寫的外部／上傳路徑不影響顯示；
+   銀山段落的 Wikimedia 圖換成本站紅衣旅人圖後，與封面同圖，
+   由去重保留封面一張，頁面不再出現另一張銀山雪夜圖 */
+function normalizeBodyImgs(html){
+  return String(html||"")
+    .replace(/https?:\/\/[^"'\s]*Night_in_Ginzan_Onsen_town_January_2022_A\.jpg/g,PHOTOS.ginzan.img)
+    .split("https://lohasjournal.com/images/uploads/chiangmai-elephants.jpg").join(PHOTOS.elephants.img)
+    .split("https://www.lohasjournal.com/images/uploads/chiangmai-elephants.jpg").join(PHOTOS.elephants.img)
+    .split("https://lohasjournal.com/images/uploads/chiangrai-blue-temple.jpg").join(PHOTOS.blueTemple.img)
+    .split("https://lohasjournal.com/images/uploads/chiangmai-blue-temple.jpg").join(PHOTOS.blueTemple.img)
+    .split("https://www.lohasjournal.com/images/uploads/chiangrai-blue-temple.jpg").join(PHOTOS.blueTemple.img);
+}
 function parseCmsArticle(name,text){
   var parsed=parseFrontmatter(text),fm=parsed.fm,body=parsed.body||"";
   var title=(fm.title||"").trim();
@@ -1088,9 +1112,7 @@ function parseCmsArticle(name,text){
     season:(fm.season||"").trim(), title:title, dek:dek,
     img:cover.img, alt:cover.alt||title, credit:cover.credit||"",
     date:date, read:"約 "+mins+" 分鐘",
-    body:[], bodyHtml:injectFigures(
-      mdToHtml(bodyTrim).split("https://lohasjournal.com/images/uploads/chiangmai-elephants.jpg")
-        .join(PHOTOS.elephants.img),slug,cover.img),
+    body:[], bodyHtml:injectFigures(normalizeBodyImgs(mdToHtml(bodyTrim)),slug,cover.img),
     searchText:plainText(bodyTrim).slice(0,4000),
     tourUrl:tourUrl, tourCode:tourCode, tourLabel:title, faq:[]
   };
