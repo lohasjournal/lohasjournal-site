@@ -131,6 +131,37 @@ section{padding:52px 0 8px}
   font-weight:900;font-size:1.25rem;background:linear-gradient(transparent,rgba(5,20,17,.82))}
 .dest small{display:block;font-family:"Noto Sans TC",sans-serif;font-weight:400;font-size:.8rem;color:#d8e6e0}
 
+/* Instagram Reels：官方 embed 嵌入，連結卡片為底層備援 */
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+@media(max-width:900px){.ig-grid{grid-template-columns:1fr;max-width:420px;margin:0 auto}}
+.ig-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column}
+.ig-frame{position:relative;height:620px;background:var(--sand);flex:none}
+.ig-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;
+  opacity:0;transition:opacity .4s}
+.ig-frame iframe.loaded{opacity:1}
+.ig-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:10px;text-align:center;padding:28px;color:var(--muted)}
+.ig-fallback b{font-family:"Noto Serif TC",serif;font-size:1.25rem;color:var(--ink)}
+.ig-fallback a{color:var(--teal);font-weight:700;padding:8px 4px}
+.ig-meta{padding:16px 20px 18px;display:flex;align-items:center;gap:12px}
+.ig-meta b{font-family:"Noto Serif TC",serif;font-size:1.05rem}
+.ig-meta span{display:block;color:var(--muted);font-size:.85rem;line-height:1.6}
+.ig-meta a{margin-left:auto;flex:none;color:var(--teal);font-weight:700;font-size:.9rem;padding:8px 2px;white-space:nowrap}
+.ig-follow{text-align:center;margin-top:30px}
+.ig-icon{width:1.15em;height:1.15em;flex:none}
+.nav-ig{margin-left:6px;border:1px solid var(--line);color:var(--ink)!important;background:var(--surface)}
+.nav-ig:hover{border-color:var(--teal);color:var(--teal)!important;background:var(--sand)!important}
+.nav-ig .ig-short{display:none}
+@media(max-width:760px){
+  .nav-ig .ig-full{display:none}
+  .nav-ig .ig-short{display:inline}
+  .ig-grid{gap:30px}
+  .ig-frame{height:600px}
+  .ig-meta{padding:18px 20px 20px}
+  .ig-follow{margin-top:34px}
+}
+
 /* about strip + footer */
 .about-strip{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;background:var(--sand);
   border-radius:20px;padding:36px clamp(20px,4vw,44px);align-items:center}
@@ -266,6 +297,7 @@ table.info th{width:9.5em;color:var(--teal);font-weight:700;white-space:nowrap}
   <div class="wrap mast-in">
     <a class="brand" href="#/"><b data-site-name></b><span>LOHAS TRAVEL JOURNAL</span></a>
     <nav class="main" id="mainNav" aria-label="主要分類"></nav>
+    <a class="nav-ig" style="padding:8px 15px;border-radius:999px;font-weight:700" href="https://www.instagram.com/lohastravel/" target="_blank" rel="noopener" aria-label="樂活旅遊 Instagram @lohastravel"><span class="ig-full">Instagram</span><span class="ig-short">IG</span> ↗</a>
     <a class="nav-cta" style="padding:9px 16px;border-radius:999px;font-weight:700" href="https://www.lohastravel.com.tw/" target="_blank" rel="noopener">找行程 ↗</a>
   </div>
 </header>
@@ -286,6 +318,7 @@ table.info th{width:9.5em;color:var(--teal);font-weight:700;white-space:nowrap}
       <a href="#/cat/proposals">樂活提案</a>
       <a href="#/about">關於樂活</a>
       <a href="https://www.lohastravel.com.tw/" target="_blank" rel="noopener">樂活旅遊官網 ↗</a>
+      <a href="https://www.instagram.com/lohastravel/" target="_blank" rel="noopener">Instagram @lohastravel ↗</a>
       <a href="https://lin.ee/6aOLpVT" target="_blank" rel="noopener">LINE 諮詢 ↗</a>
     </nav>
   </div>
@@ -299,6 +332,13 @@ table.info th{width:9.5em;color:var(--teal);font-weight:700;white-space:nowrap}
 var SITE_NAME = "樂活旅行社 - 旅人誌";
 var OFFICIAL = "https://www.lohastravel.com.tw/";
 var LINE_URL = "https://lin.ee/6aOLpVT";
+var IG_URL = "https://www.instagram.com/lohastravel/";
+/* 樂活旅遊 Instagram 最新 Reels（官方 embed）：換新影片時改這裡即可 */
+var IG_REELS = [
+  {place:"西澳", url:"https://www.instagram.com/reel/DgcsRQuz1-b/"},
+  {place:"北海道", url:"https://www.instagram.com/reel/Df9mKvaT_yC/"},
+  {place:"摩洛哥", url:"https://www.instagram.com/reel/DfpMEmTTelb/"}
+];
 
 var CATS = [
   {id:"destinations", name:"目的地指南", desc:"按地區認識一個地方：怎麼去、看什麼、什麼季節最對味。"},
@@ -811,6 +851,36 @@ function cardsHtml(list,seed){
   return list.map(function(a){return card(a,uniq(a.img,a.alt,a.credit));}).join('');
 }
 
+/* Instagram 區塊：連結卡片為底層，官方 embed iframe 疊在上方；
+   embed 載入成功才淡入顯示，載入失敗或被擋時保留連結卡片可點。 */
+function igSection(){
+  var icon='<svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none"/></svg>';
+  var cards=IG_REELS.map(function(r){
+    return '<div class="ig-card"><div class="ig-frame">'
+      +'<div class="ig-fallback">'+icon+'<b>'+esc(r.place)+'</b>'
+      +'<span>樂活旅遊 Instagram Reels</span>'
+      +'<a href="'+r.url+'" target="_blank" rel="noopener">在 Instagram 觀看 ↗</a></div>'
+      +'<iframe src="'+r.url+'embed/" title="樂活旅遊 Instagram Reels：'+esc(r.place)+'" '
+      +'sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" '
+      +'referrerpolicy="no-referrer" loading="lazy" scrolling="no"></iframe></div>'
+      +'<div class="ig-meta"><div><b>'+esc(r.place)+'</b><span>@lohastravel・Reels</span></div>'
+      +'<a href="'+r.url+'" target="_blank" rel="noopener">在 Instagram 觀看 ↗</a></div></div>';
+  }).join('');
+  return '<section><div class="wrap"><div class="sec-head"><h2>樂活旅遊 Instagram</h2>'
+    +'<p>@lohastravel・跟著影片，先出發一半</p>'
+    +'<a href="'+IG_URL+'" target="_blank" rel="noopener">追蹤我們 →</a></div>'
+    +'<div class="ig-grid">'+cards+'</div>'
+    +'<div class="ig-follow"><a class="btn teal" href="'+IG_URL+'" target="_blank" rel="noopener">'
+    +icon+'追蹤 @lohastravel ↗</a></div>'
+    +'</div></section>';
+}
+function initIg(){
+  var frames=document.querySelectorAll(".ig-frame iframe");
+  frames.forEach(function(f){
+    f.addEventListener("load",function(){ f.classList.add("loaded"); });
+  });
+}
+
 function home(){
   var hero=byId("tohoku-snow");
   var picks=[byId("kyushu-winter"),byId("kansai-family"),byId("taiwan-winter")];
@@ -887,6 +957,8 @@ function home(){
           +'<span>'+d.name+'<small>'+d.sub+'</small></span></a>';
       }).join('')
     +'</div></div></section>';
+
+  h+=igSection();
 
   h+='<section style="padding-bottom:8px"><div class="wrap"><div class="about-strip"><div>'
     +'<h2>關於'+esc(SITE_NAME)+'</h2>'
@@ -1035,6 +1107,7 @@ function render(keepPlace){
   else if(parts[0]==="about"){ pageHtml=aboutPage(); title="關於樂活｜"+SITE_NAME; }
   else pageHtml=home();
   app.innerHTML=fixLocalImgs(pageHtml);
+  initIg();
   document.title=title;
   var links=document.querySelectorAll("#mainNav a");
   links.forEach(function(l){
