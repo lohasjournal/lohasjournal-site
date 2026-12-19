@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lohasjournal.com/sitemap.xml
