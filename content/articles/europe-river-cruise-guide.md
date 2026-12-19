@@ -3,13 +3,13 @@ title: "歐洲河輪完全指南：萊茵、多瑙、塞納、隆河、杜羅怎
 category: "旅遊知識"
 date: "2026-12-19"
 summary: "河輪和海輪差在哪？五大河系、船公司、法式陽台艙、鬱金香與聖誕市集季節、水位風險、岸上行程、小費與打包，第一次搭歐洲河輪前最完整的一篇。"
-cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/AmaVenita_River_Cruise_Boat_-_Rudesheim_-_Rhine_River_Gorge_-_Germany_%282_of_2%29_%2838526110422%29.jpg/1280px-AmaVenita_River_Cruise_Boat_-_Rudesheim_-_Rhine_River_Gorge_-_Germany_%282_of_2%29_%2838526110422%29.jpg"
+cover: "/images/uploads/emerald-luna.jpg"
 tour_url: "https://www.lohastravel.com.tw/"
 ---
 歐洲河輪是近年台灣旅人詢問度最高的旅行方式之一，但它和大家熟悉的海輪郵輪，骨子裡是兩種完全不同的旅行。海輪像一座會移動的度假村，河輪則像一間沿著河流慢慢開的精品旅館：船不大、人不多、每天醒來窗外就是一座新的老城，步行幾分鐘就進市中心。這篇把第一次搭河輪前最該知道的事一次講清楚——五大河系怎麼選、船公司與船型差異、艙房怎麼挑、什麼季節最美、水位出狀況怎麼辦、岸上行程與自由時間怎麼分配、餐飲酒水小費怎麼算、行李怎麼打包、適合誰、不適合誰，以及預算該怎麼拆。讀完你會知道自己適不適合河輪，也能和旅行社談出一趟真正合身的行程。
 
-![萊茵河谷的河輪](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/AmaVenita_River_Cruise_Boat_-_Rudesheim_-_Rhine_River_Gorge_-_Germany_%282_of_2%29_%2838526110422%29.jpg/1280px-AmaVenita_River_Cruise_Boat_-_Rudesheim_-_Rhine_River_Gorge_-_Germany_%282_of_2%29_%2838526110422%29.jpg)
-*萊茵河谷呂德斯海姆附近的河輪｜照片：Gary Bembridge，CC BY 2.0（Wikimedia Commons）*
+![歐洲河輪航行於萊茵河谷](https://lohasjournal.com/images/uploads/emerald-luna.jpg)
+*歐洲河輪航行於萊茵河谷，兩岸是葡萄園與古堡*
 
 ## 河輪 vs 海輪：先搞懂差異，再決定要不要上船
 
