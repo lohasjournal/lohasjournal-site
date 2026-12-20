@@ -2,7 +2,7 @@
 title: "香逢雙龍灣 6 日：下龍灣海豚號、陸龍灣舟遊與河內藝術列車"
 category: "樂活提案"
 summary: "台中出發的北越雙龍灣之旅：下龍灣石灰岩海灣、陸龍灣河上喀斯特、五城門藝術列車與廣富球製香村，景點深度介紹與旅人貼士。"
-cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/H%E1%BA%A1_Long_Bay.jpg/1280px-H%E1%BA%A1_Long_Bay.jpg"
+cover: "/images/uploads/halong-cover.jpg"
 tour_code: "HAN06VJ270213AQ"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?HAN06VJ270213AQ"
 date: "2026-12-20"
@@ -39,13 +39,13 @@ date: "2026-12-20"
 
 ## 河內：千年古都的生活現場
 
-![河內還劍湖](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Hanoi%2C_Vietnam%2C_Hoan_Kiem_Lake.jpg/1280px-Hanoi%2C_Vietnam%2C_Hoan_Kiem_Lake.jpg)
-*河內還劍湖｜照片：Vyacheslav Argenberg，CC BY 4.0（Wikimedia Commons）*
+![河內還劍湖龜塔](/images/uploads/hanoi-hoan-kiem.jpg)
+*河內還劍湖龜塔*
 
 河內是越南首都，擁有超過千年歷史，古街區（三十六行街）以行業命名街道，銀街、絲街、藥材街，窄窄的管屋、滿街機車與路邊小吃攤，是東南亞最有生活感的首都之一。還劍湖是市中心的心臟，湖中龜塔與玉山祠、紅色棲旭橋是經典畫面，清晨有市民打太極、跳舞，傍晚則是散步與約會的人潮。旅人建議：過馬路時保持穩定步速、不要突然停下或後退，機車會自動繞開你，這是河內生存法則第一條。古街適合慢慢逛，咖啡、法國麵包、河粉小店一家接一家，記得把錢包與手機收好，人多擁擠處提高警覺。
 
-![河內古街](https://upload.wikimedia.org/wikipedia/commons/6/62/A_typical_street_in_the_Hanoi_old_quarter_%2831308428282%29.jpg)
-*河內古街｜照片：shankar s.，CC BY 2.0（Wikimedia Commons）*
+![河內三十六古街](/images/uploads/hanoi-old-quarter.jpg)
+*河內三十六古街的路邊小吃與日常*
 
 ## 五城門藝術列車：移動的文化展覽
 
