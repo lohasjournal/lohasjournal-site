@@ -2,7 +2,7 @@
 title: "高雄出發釜山滑雪趣 5 天：新手滑雪、長腳蟹吃到飽與白淺灘海景"
 category: "樂活提案"
 summary: "高雄出發的釜山冬天五天：第一次滑雪怎麼玩不怕跌、長腳蟹吃到飽、白淺灘文化村與南浦洞逛街，景點深度介紹與旅人經驗。"
-cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Haeundae_Beach_in_Busan.jpg/1280px-Haeundae_Beach_in_Busan.jpg"
+cover: "/images/uploads/busan-gwangalli.jpg"
 tour_code: "PUS057C270131CK"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?PUS057C270131CK"
 date: "2026-12-20"
