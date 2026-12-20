@@ -13,8 +13,8 @@ date: "2026-12-20"
 
 ## 杜夢灣：關島的心臟，白沙與淺灘
 
-![杜夢灣海灘](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Beach_of_Tumon_Bay%2C_Guam%2C_USA_%288323932587%29.jpg/1280px-Beach_of_Tumon_Bay%2C_Guam%2C_USA_%288323932587%29.jpg)
-*杜夢灣海灘｜照片：Luke Ma，CC BY 2.0（Wikimedia Commons）*
+![杜夢灣海灘](/images/uploads/guam-tumon.jpg)
+*杜夢灣海灘與度假飯店*
 
 杜夢灣（Tumon Bay）是關島旅遊的核心，弧形海灣沿岸排滿度假飯店、餐廳與商場，海水是層次分明的藍綠色，沙灘細白，近岸水淺又平靜，因為整片海灣是海洋保護區，浮潛就能看到熱帶魚與珊瑚。對帶小孩的家庭特別友善：孩子在淺灘玩水，大人在沙灘椅上看海，不需要出海就有一整天的海島感。
 
