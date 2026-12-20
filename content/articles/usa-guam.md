@@ -2,7 +2,7 @@
 title: "關島自由行 5 日：杜夢灣、戀人岬與查莫洛文化，春節包機買一送一怎麼玩"
 category: "樂活提案"
 summary: "杜夢灣白沙、戀人岬傳說、查莫洛夜市與南島美食，關島圓山酒店自由行五日深度介紹，含買一送一條件說明。"
-cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Beach_of_Tumon_Bay%2C_Guam%2C_USA_%288323932587%29.jpg/1280px-Beach_of_Tumon_Bay%2C_Guam%2C_USA_%288323932587%29.jpg"
+cover: "/images/uploads/guam-cover.jpg"
 tour_code: "GUM05JX270202A"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?GUM05JX270202A"
 date: "2026-12-20"
