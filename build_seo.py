@@ -27,6 +27,83 @@ def parse(p):
     body = m.group(2) if m else t
     return fm or {}, body
 
+# Mirror the homepage app's image rules (index.html dedupeBodyHtml /
+# cleanCaption) so static SEO pages show the same thing visitors see:
+# no photo repeated on one page (cover included), Hsu-supplied photos
+# keep only their sight-description caption, Wikimedia credit stays.
+# Sole exception, at Hsu's request: the Chiang Mai elephant photo is
+# both cover and elephant-camp section image.
+COVER_REPEAT_OK = {"chiangmai-elephants.jpg"}
+
+def img_key(u):
+    s = re.split(r"[?#]", u or "")[0]
+    s = s.rsplit("/", 1)[-1].lower()
+    return re.sub(r"^\d+px-", "", s)
+
+def clean_caption(s):
+    s = (s or "").strip()
+    if not re.search(r"unsplash|付費素材|使用者提供|主理人提供", s, re.I):
+        return s
+    s = re.sub(r"[｜|]\s*(?:照片(?:來源)?|圖片來源|來源)?\s*[:：]?\s*[^｜|]*"
+               r"(?:unsplash|付費素材|使用者提供|主理人提供)[^｜|]*$", "", s, flags=re.I)
+    s = re.sub(r"\s*[（(][^（）()]*(?:unsplash|付費素材|使用者提供|主理人提供)"
+               r"[^（）()]*[）)]\s*$", "", s, flags=re.I)
+    s = re.sub(r"^(?:照片(?:來源)?|圖片來源|來源)\s*[:：]\s*.*$", "", s, flags=re.I)
+    if re.match(r"^(?:unsplash|付費素材.*|使用者提供.*|主理人提供.*)$", s, re.I):
+        s = ""
+    return re.sub(r"[｜|：:，,、\s]+$", "", s).strip()
+
+def clean_body(body_html, cover):
+    # Drop standalone source lines (e.g. "> 圖片來源：…（Unsplash）").
+    body_html = re.sub(
+        r"<blockquote>\s*<p>(?:(?!</p>).)*?(?:unsplash|付費素材|使用者提供)"
+        r"(?:(?!</p>).)*?</p>\s*</blockquote>", "", body_html,
+        flags=re.I | re.S)
+    # Clean italic captions (same paragraph as the image, or their
+    # own paragraph); remove ones left empty.
+    def cap_sub(m):
+        inner = re.sub(r"<[^>]+>", "", m.group(1))
+        cleaned = clean_caption(inner)
+        if cleaned == inner.strip():
+            return m.group(0)
+        return f"<em>{html.escape(cleaned)}</em>" if cleaned else ""
+    body_html = re.sub(
+        r"<em>((?:(?!</em>).)*?(?:unsplash|付費素材|使用者提供|主理人提供)"
+        r"(?:(?!</em>).)*?)</em>", cap_sub, body_html, flags=re.I | re.S)
+    body_html = re.sub(r"<p>\s*</p>", "", body_html)
+    # Dedupe body images against the cover and each other, taking the
+    # caption paragraph that follows a removed image with it.
+    cover_key = img_key(cover)
+    seen = {cover_key} if cover_key else set()
+    repeat_used = set()
+    cover_caption = []
+    def img_sub(m):
+        key = img_key(m.group(1) or m.group(2))
+        if not key:
+            return ""
+        if key in seen:
+            if key == cover_key and key in COVER_REPEAT_OK \
+                    and key not in repeat_used:
+                repeat_used.add(key)
+                return m.group(0)
+            if key == cover_key and not cover_caption:
+                # Keep the removed duplicate's caption (Wikimedia
+                # credit included) as the hero image's caption.
+                cap = re.search(r"<em>(.*?)</em>", m.group(0), re.S)
+                if cap:
+                    cover_caption.append(
+                        re.sub(r"<[^>]+>", "", cap.group(1)).strip())
+            return ""
+        seen.add(key)
+        return m.group(0)
+    body_html = re.sub(
+        r'<p><img[^>]*\ssrc="([^"]*)"[^>]*>'
+        r'(?:\s*<em>.*?</em>)?\s*</p>'
+        r'(?:\s*<p><em>.*?</em></p>)?'
+        r'|<img[^>]*\ssrc="([^"]*)"[^>]*>',
+        img_sub, body_html, flags=re.S)
+    return body_html, (cover_caption[0] if cover_caption else "")
+
 articles = []
 for p in sorted((ROOT / "content/articles").glob("*.md")):
     fm, body = parse(p)
@@ -40,7 +117,8 @@ for p in sorted((ROOT / "content/articles").glob("*.md")):
     tour_url = fm.get("tour_url") or (
         f"https://www.lohastravel.com.tw/travel_content.html?{fm['tour_code']}"
         if fm.get("tour_code") else "https://www.lohastravel.com.tw/")
-    body_html = markdown.markdown(body, extensions=["tables", "sane_lists"])
+    body_html, cover_caption = clean_body(
+        markdown.markdown(body, extensions=["tables", "sane_lists"]), cover)
     url = f"{SITE}/articles/{slug}/"
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "headline": title, "description": summary,
@@ -67,7 +145,7 @@ a{{color:#0b6e4f}}header,footer{{max-width:760px;margin:0 auto;padding:18px 20px
 table{{border-collapse:collapse;width:100%}}td,th{{border:1px solid #cfddd2;padding:8px}}</style></head>
 <body><header><a href="{SITE}/">樂活帶你玩</a>・分享旅遊知識與旅遊樂趣</header>
 <main><h1>{html.escape(title)}</h1><p>{html.escape(summary)}</p>
-{f'<img src="{html.escape(cover)}" alt="{html.escape(title)}">' if cover else ''}
+{f'<img src="{html.escape(cover)}" alt="{html.escape(title)}">' if cover else ''}{f'<p><em>{html.escape(cover_caption)}</em></p>' if cover_caption else ''}
 {body_html}
 <p><a class="cta" href="{html.escape(tour_url)}">讀完想出發了嗎？看樂活旅遊對應行程</a></p>
 <p><a href="https://lin.ee/6aOLpVT">LINE 諮詢樂活旅遊</a>・<a href="{SITE}/">回樂活帶你玩首頁看更多文章</a></p>
