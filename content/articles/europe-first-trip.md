@@ -30,7 +30,6 @@ date: "2026-12-21"
 ![羅馬競技場](https://images.pexels.com/photos/1797161/pexels-photo-1797161.jpeg?auto=compress&w=1260)
 *羅馬競技場，兩千年前的帝國地標*
 
-![里斯本黃色電車](https://kaboompics.com/cache_1/b/b/2/d/e/bb2de75f0df3795d356b129ccf21970e10ef0631.jpeg)
 *里斯本著名的28號黃色電車，穿行在老城坡道之間*
 
 ![聖托里尼](https://images.pexels.com/photos/1010640/pexels-photo-1010640.jpeg?auto=compress&w=1260)
@@ -87,4 +86,4 @@ date: "2026-12-21"
 
 ---
 
-圖片來源：封面巴黎（Unsplash，Unsplash License）；阿姆斯特丹運河屋（Mathias Reding／Pexels，Pexels License）；巴黎街景（Adrien Olichon／Burst by Shopify，Burst License）；羅馬競技場（Chait Goli／Pexels，Pexels License）；里斯本電車（Karolina Grabowska／Kaboompics，Kaboompics License）；聖托里尼（jimmy teoh／Pexels，Pexels License）；布拉格（Pixabay，Pixabay Content License）。以上授權皆可商業使用、不需標註，本文仍列出來源以示尊重。
+圖片來源：封面巴黎（Unsplash，Unsplash License）；阿姆斯特丹運河屋（Mathias Reding／Pexels，Pexels License）；巴黎街景（Adrien Olichon／Burst by Shopify，Burst License）；羅馬競技場（Chait Goli／Pexels，Pexels License）；聖托里尼（jimmy teoh／Pexels，Pexels License）；布拉格（Pixabay，Pixabay Content License）。以上授權皆可商業使用、不需標註，本文仍列出來源以示尊重。
