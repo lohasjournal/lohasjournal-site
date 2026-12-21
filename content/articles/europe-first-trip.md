@@ -30,7 +30,6 @@ date: "2026-12-21"
 ![羅馬競技場](https://images.pexels.com/photos/1797161/pexels-photo-1797161.jpeg?auto=compress&w=1260)
 *羅馬競技場，兩千年前的帝國地標*
 
-*里斯本著名的28號黃色電車，穿行在老城坡道之間*
 
 ![聖托里尼](https://images.pexels.com/photos/1010640/pexels-photo-1010640.jpeg?auto=compress&w=1260)
 *聖托里尼的白屋與藍頂教堂，面對愛琴海*
