@@ -4,7 +4,7 @@ category: "旅遊知識"
 summary: "從列入 UNESCO 非物質文化遺產的小販文化，到麥士威熟食中心天天海南雞飯的排隊人潮，認識新加坡最日常、也最迷人的吃飯方式。"
 cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maxwell_Food_Centre.jpg/960px-Maxwell_Food_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240329172924"
 tour_code: ""
-tour_url: "https://www.lohastravel.com.tw/travel_list.html?0///162///378/////////0///0///"
+tour_url: ""
 date: "2026-12-21"
 ---
 在新加坡，想認識這座城市，不一定要先去摩天大樓頂樓。找一間小販中心（Hawker Centre），在午餐時間走進去，聽攤主俐落的招呼聲、看不同族群的人坐在同一張長桌旁吃飯，你大概就懂了新加坡的一半。這裡沒有精緻擺盤，也很少有人慢慢翻菜單；大家心裡都有自己的口袋名單，點餐、找位、開吃，節奏明快，卻一點也不冷漠。

@@ -3,8 +3,8 @@ title: "美功鐵道市場小故事：火車開進菜市場，攤販收傘的泰
 category: "旅遊知識"
 summary: "曼谷近郊夜功府的美功鐵道市場，火車每天穿過攤位之間，攤販收傘、收攤、再若無其事擺回來——這不是表演，是他們的生活。"
 cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Maeklong_Railway_Market_%287996361646%29.jpg/1280px-Maeklong_Railway_Market_%287996361646%29.jpg"
-tour_code: "BKK05JX270113LB"
-tour_url: "https://www.lohastravel.com.tw/travel_content.html?BKK05JX270113LB"
+tour_code: ""
+tour_url: ""
 date: "2026-12-21"
 ---
 全世界有很多市場，但把鐵軌當走道的，大概只有泰國美功鐵道市場（Maeklong Railway Market）這一座。這裡在曼谷西南邊的夜功府（Samut Songkhram），泰文名字叫「Talad Rom Hoop」，意思是「收傘市場」——名字本身就是劇透：每當火車要進站，沿著鐵軌兩旁擺攤的攤販就收起遮陽傘、拉回貨架，讓列車從魚蝦、蔬菜和水果中間緩緩開過去；火車一過，傘再撐開，市場像什麼事都沒發生一樣繼續做生意。
@@ -56,4 +56,4 @@ date: "2026-12-21"
 **Q：只看火車就走會不會太可惜？**
 會。留半小時逛市場、吃點小吃，你看到的就不只是「火車穿市場」的畫面，而是一座活了一百多年的在地市集。
 
-下次去曼谷、芭達雅一帶玩，不妨把美功鐵道市場排進近郊一日遊；樂活旅遊的曼谷行程資訊，可以從文末連結看看最新安排。
+下次去曼谷一帶玩，不妨把美功鐵道市場排進近郊一日遊。

@@ -3,8 +3,8 @@ title: "少女峰鐵道小故事：挖了16年山洞，只為把火車開上歐�
 category: "旅遊知識"
 summary: "1896年動工、鑽進艾格峰肚子裡的少女峰鐵道，載著旅人抵達海拔3454公尺的歐洲最高車站，看冰宮與阿萊奇冰川。"
 cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Komposition_der_Jungfraubahn_vor_M%C3%B6nch_und_Jungfrau.jpg/1280px-Komposition_der_Jungfraubahn_vor_M%C3%B6nch_und_Jungfrau.jpg"
-tour_code: "SWS10BR270113PAK"
-tour_url: "https://www.lohastravel.com.tw/travel_content.html?SWS10BR270113PAK"
+tour_code: ""
+tour_url: ""
 date: "2026-12-21"
 ---
 有些鐵道是為了趕路，有些鐵道光是「蓋得出來」就是奇蹟。瑞士的少女峰鐵道（Jungfraubahn）屬於後者：它把火車開進艾格峰的山肚子裡，一路爬到海拔3454公尺的少女峰車站（Jungfraujoch），那是歐洲最高的火車站，大家叫它「歐洲之巔」（Top of Europe）。一百多年前的人，到底為什麼要做這麼瘋狂的事？
@@ -54,4 +54,4 @@ date: "2026-12-21"
 
 **Q：小孩和長輩適合上少女峰嗎？** 多數人可以，但海拔高，嬰幼兒、心肺疾病患者請先諮詢醫師；長輩放慢步調、多休息，通常也能享受歐洲之巔的風景。
 
-挖了16年山洞、等了百年還在跑的少女峰鐵道，是瑞士人把工程做成風景的代表作。樂活旅遊的瑞士行程也會安排登上少女峰，想親眼看看歐洲之巔，可以參考行程頁，細節以官網與行前說明為準。
+挖了16年山洞、等了百年還在跑的少女峰鐵道，是瑞士人把工程做成風景的代表作。想親眼看看歐洲之巔，記得把天氣與體力都留給它。
