@@ -1,6 +1,6 @@
 ---
 title: "華欣旅遊指南：泰國皇室的海邊小鎮，海灘、夜市與火車站的慢旅行"
-category: "目的地指南"
+category: "旅遊知識"
 summary: "離曼谷約三小時的華欣，是泰國皇室的避暑地。長長的海灘、紅白火車站、夜市海鮮與三百峰考龍穴，適合想慢下來的旅人。"
 cover: "https://images.unsplash.com/photo-1651377001727-ef3a8ef0872d?w=1280&q=80&auto=format&fit=crop"
 tour_code: ""

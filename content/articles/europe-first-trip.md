@@ -1,6 +1,6 @@
 ---
 title: "第一次去歐洲怎麼選？西歐經典、南歐陽光與中東歐老城，一次看懂"
-category: "目的地指南"
+category: "旅遊知識"
 summary: "第一次歐洲旅行不必貪心跑遍全洲。依興趣、季節、天數與預算概念，選一條最適合自己的路線：西歐經典、南歐海島，或中東歐老城。"
 cover: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1280&q=80&auto=format&fit=crop"
 tour_code: ""
