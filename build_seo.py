@@ -116,7 +116,9 @@ for p in sorted((ROOT / "content/articles").glob("*.md")):
     date = str(fm.get("date", "2026-12-19"))
     tour_url = fm.get("tour_url") or (
         f"https://www.lohastravel.com.tw/travel_content.html?{fm['tour_code']}"
-        if fm.get("tour_code") else "https://www.lohastravel.com.tw/")
+        if fm.get("tour_code") else "")
+    cta_html = (f'<p><a class="cta" href="{html.escape(tour_url)}">'
+                '讀完想出發了嗎？看樂活旅遊對應行程</a></p>') if tour_url else ""
     body_html, cover_caption = clean_body(
         markdown.markdown(body, extensions=["tables", "sane_lists"]), cover)
     url = f"{SITE}/articles/{slug}/"
@@ -147,7 +149,7 @@ table{{border-collapse:collapse;width:100%}}td,th{{border:1px solid #cfddd2;padd
 <main><h1>{html.escape(title)}</h1><p>{html.escape(summary)}</p>
 {f'<img src="{html.escape(cover)}" alt="{html.escape(title)}">' if cover else ''}{f'<p><em>{html.escape(cover_caption)}</em></p>' if cover_caption else ''}
 {body_html}
-<p><a class="cta" href="{html.escape(tour_url)}">讀完想出發了嗎？看樂活旅遊對應行程</a></p>
+{cta_html}
 <p><a href="https://lin.ee/6aOLpVT">LINE 諮詢樂活旅遊</a>・<a href="{SITE}/">回樂活帶你玩首頁看更多文章</a></p>
 </main><footer>樂活旅遊（樂活旅行社股份有限公司）｜臺北市松山區南京東路3段346之3號9樓 (02)2777-1997｜台中市西區五權七街135號 (04)3707-3535｜團體旅遊・畢業旅行・企業旅遊・客製包團</footer>
 </body></html>"""

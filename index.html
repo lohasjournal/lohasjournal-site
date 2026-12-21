@@ -1095,12 +1095,12 @@ function articlePage(id){
     ctaDesc='想親自體驗？點下方按鈕直接看對應的樂活旅遊行程頁；日期、價格與名額以行程頁公告為準。想客製包團或調整天數，也可以直接用 LINE 聊聊。';
     ctaBtn='看對應行程 ↗';
   } else {
-    ctaDesc='更多目的地靈感在樂活旅遊官網；想把想法變成行程，用 LINE 跟我們聊聊——你有想法，我有辦法。';
-    ctaBtn='到樂活旅遊官網看行程 ↗';
+    ctaDesc='想把想法變成行程，用 LINE 跟我們聊聊——你有想法，我有辦法。';
+    ctaBtn='';
   }
   h+='<div class="cta-box"><h3>讀完想出發了嗎？</h3>'
     +'<p style="margin:0;color:var(--muted)">'+ctaDesc+'</p>'
-    +'<div class="btns"><a class="btn" href="'+esc(a.tourUrl||OFFICIAL)+'" target="_blank" rel="noopener">'+ctaBtn+'</a>'
+    +'<div class="btns">'+(ctaBtn?'<a class="btn" href="'+esc(a.tourUrl)+'" target="_blank" rel="noopener">'+ctaBtn+'</a>':'')
     +'<a class="btn teal" href="'+LINE_URL+'" target="_blank" rel="noopener">LINE 諮詢 ↗</a></div></div>'
     +'</article>';
   var pageKeys={};
