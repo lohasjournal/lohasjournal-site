@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="description" content="樂活帶你玩｜樂活旅遊（樂活旅行社）的旅遊知識與行程提案：目的地指南、季節時刻、旅遊知識與樂活提案，陪你把下一趟旅行想清楚。">
+<meta name="description" content="樂活帶你玩｜樂活旅遊（樂活旅行社）的旅遊知識與行程提案：季節時刻、旅遊知識與樂活提案，陪你把下一趟旅行想清楚。">
 <link rel="icon" href="data:,">
 <title>樂活帶你玩｜樂活旅遊（樂活旅行社）旅遊知識與行程提案</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -312,7 +312,7 @@ table.info th{width:9.5em;color:var(--teal);font-weight:700;white-space:nowrap}
 </style>
 <link rel="canonical" href="https://lohasjournal.com/">
 <meta property="og:type" content="website"><meta property="og:title" content="樂活帶你玩｜樂活旅遊（樂活旅行社）旅遊知識與行程提案">
-<meta property="og:description" content="分享旅遊知識與旅遊樂趣：目的地指南、季節時刻、樂活提案。樂活旅遊（樂活旅行社）團體旅遊、畢業旅行、企業旅遊。">
+<meta property="og:description" content="分享旅遊知識與旅遊樂趣：季節時刻、旅遊知識、樂活提案。樂活旅遊（樂活旅行社）團體旅遊、畢業旅行、企業旅遊。">
 <meta property="og:url" content="https://lohasjournal.com/"><meta property="og:site_name" content="樂活帶你玩">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TravelAgency", "name": "樂活旅遊（樂活旅行社股份有限公司）", "alternateName": ["樂活旅遊", "樂活旅行社", "Lohas Travel", "樂活帶你玩"], "url": "https://www.lohastravel.com.tw/", "telephone": "+886-2-2777-1997", "address": {"@type": "PostalAddress", "streetAddress": "南京東路3段346之3號9樓", "addressLocality": "臺北市松山區", "addressCountry": "TW"}, "sameAs": ["https://www.facebook.com/lohastour/", "https://www.instagram.com/lohastravel/", "https://lohasjournal.com"]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZPHKERQCV4"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-ZPHKERQCV4");</script></head>
@@ -335,7 +335,6 @@ table.info th{width:9.5em;color:var(--teal);font-weight:700;white-space:nowrap}
       台中：台中市西區五權七街135號・(04)3707-3535</div>
     </div>
     <nav aria-label="頁尾連結">
-      <a href="#/cat/destinations">目的地指南</a>
       <a href="#/cat/seasons">季節時刻</a>
       <a href="#/cat/knowledge">旅遊知識</a>
       <a href="#/cat/proposals">樂活提案</a>
@@ -361,7 +360,6 @@ var IG_URL = "https://www.instagram.com/lohastravel/";
 var FB_URL = "https://www.facebook.com/lohastour/?locale=zh_TW";
 
 var CATS = [
-  {id:"destinations", name:"目的地指南", desc:"按地區認識一個地方：怎麼去、看什麼、什麼季節最對味。"},
   {id:"seasons",      name:"季節時刻",   desc:"跟著季節旅行——雪國、溫泉、草莓與櫻花，錯過就要再等一年。"},
   {id:"knowledge",    name:"旅遊知識",   desc:"第一次出國、泡湯禮儀、行李打包……讓旅行少一點慌張，多一點樂趣。"},
   {id:"proposals",    name:"樂活提案",   desc:"樂活旅遊精選行程的深度導讀：先讀懂目的地，再決定怎麼去。"}
@@ -500,7 +498,7 @@ var ARTICLES = [
   faq:[["泡溫泉前後要注意什麼？","空腹或酒後不要泡；泡前補充水分，泡後擦乾保暖，30 分鐘內避免劇烈活動。"]]
 },
 {
-  id:"taiwan-winter", cat:"destinations", region:"台灣", season:"冬・放空",
+  id:"taiwan-winter", cat:"knowledge", region:"台灣", season:"冬・放空",
   title:"台灣冬天放空地圖：雲海、溫泉小鎮、海邊與老街，你是哪一派？",
   dek:"天氣一冷，就想找個地方放空。台灣的冬天，你最想躲去哪裡？",
   img:"/images/site/18dd2df9371f.jpg", alt:"台北大稻埕迪化街的巴洛克式老屋立面",
@@ -972,7 +970,7 @@ function home(){
 
   if(latest.length){
     h+='<section><div class="wrap"><div class="sec-head"><h2>最新文章</h2><p>新鮮出爐的目的地故事</p>'
-      +'<a href="#/cat/destinations">全部文章 →</a></div><div class="grid">'
+      +'<a href="#/cat/knowledge">全部文章 →</a></div><div class="grid">'
       +latest.map(function(a,i){return card(a,latestIms[i]);}).join('')+'</div></div></section>';
   }
 
@@ -995,13 +993,6 @@ function home(){
     +'<a href="#/cat/knowledge">全部知識 →</a></div><div class="rows">'
     +know.map(row).join('')+'</div></div></section>';
 
-  h+='<section><div class="wrap"><div class="sec-head"><h2>目的地指南</h2><p>按地區找靈感</p>'
-    +'<a href="#/cat/destinations">全部目的地 →</a></div><div class="dest">'
-    +destTiles.map(function(d){
-        return '<a href="'+d.href+'"><img loading="lazy" src="'+esc(d.im.img)+'" alt="'+esc(d.im.alt)+'" loading="lazy">'
-          +'<span>'+d.name+'<small>'+d.sub+'</small></span></a>';
-      }).join('')
-    +'</div></div></section>';
 
   h+=fbVideoSection();
   h+=igSection();
@@ -1022,7 +1013,6 @@ function catPage(id){
   var cat=null; for(var i=0;i<CATS.length;i++) if(CATS[i].id===id) cat=CATS[i];
   if(!cat) return home();
   var list=ARTICLES.filter(function(a){
-    if(id==="destinations") return true;
     if(id==="seasons") return a.cat==="seasons"||a.season.indexOf("冬")===0;
     return a.cat===id;
   });
@@ -1121,8 +1111,7 @@ function aboutPage(){
     +'<p>樂活旅遊的第一個官網負責販售行程；「樂活帶你玩」負責另一件事——分享旅遊知識與旅遊樂趣。我們相信，先讀懂一個地方，旅行才會真的好玩。</p></div>'
     +'<article class="article" style="padding-top:10px">'
     +'<h2>我們寫什麼</h2>'
-    +'<p><b>目的地指南</b>：按地區認識一個地方，怎麼去、看什麼、什麼季節最對味。<br>'
-    +'<b>季節時刻</b>：雪國、溫泉、草莓與櫻花，跟著季節旅行。<br>'
+    +'<p>    +'<b>季節時刻</b>：雪國、溫泉、草莓與櫻花，跟著季節旅行。<br>'
     +'<b>旅遊知識</b>：泡湯禮儀、採果訣竅、第一次出國的準備。<br>'
     +'<b>樂活提案</b>：精選行程的深度導讀，讀完再決定怎麼去。</p>'
     +'<h2>樂活旅行社股份有限公司 Lohas Travel</h2>'
@@ -1180,9 +1169,8 @@ function render(keepPlace){
    ============================================================ */
 var CMS_API="https://api.github.com/repos/lohasjournal/lohasjournal-site/contents/content/articles";
 var CMS_SITE="https://lohasjournal.com";
-var CAT_MAP={"樂活提案":"proposals","季節時刻":"seasons","旅遊知識":"knowledge","目的地指南":"destinations",
-  "proposals":"proposals","proposal":"proposals","seasons":"seasons","season":"seasons",
-  "knowledge":"knowledge","destinations":"destinations","destination":"destinations"};
+var CAT_MAP={"樂活提案":"proposals","季節時刻":"seasons","旅遊知識":"knowledge",  "proposals":"proposals","proposal":"proposals","seasons":"seasons","season":"seasons",
+  "knowledge":"knowledge"};
 
 function safeUrl(u,isImg){
   u=String(u||"").trim().replace(/&amp;/g,"&");
