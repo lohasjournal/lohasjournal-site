@@ -7,7 +7,7 @@ tour_code: ""
 tour_url: ""
 date: "2026-12-24"
 ---
-<style>.article figcaption,figcaption{font-size:.72rem!important;color:#999!important;margin-top:4px!important;line-height:1.5!important}</style>
+<style>.article figcaption,figcaption,p>em{font-size:.72rem!important;color:#999!important;margin-top:4px!important;line-height:1.5!important}</style>
 
 第一次看到冰島的黑沙灘，很多人會先愣一下：海灘怎麼可以黑得這麼徹底？白浪一波波捲上來，退下去之後，整片沙灘像被墨汁洗過，黑得發亮。位在冰島南岸、小鎮 Vík í Mýrdal 附近的 Reynisfjara，就是這樣一個地方——它不像熱帶海灘那樣邀請你下水，反而像一座露天的地質博物館，安靜、壯闊，還帶一點讓人不敢大聲說話的氣勢。
 
