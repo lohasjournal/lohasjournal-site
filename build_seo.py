@@ -105,6 +105,7 @@ def clean_body(body_html, cover):
     return body_html, (cover_caption[0] if cover_caption else "")
 
 articles = []
+index_articles = []
 for p in sorted((ROOT / "content/articles").glob("*.md")):
     fm, body = parse(p)
     slug = p.stem
@@ -157,6 +158,12 @@ table{{border-collapse:collapse;width:100%}}td,th{{border:1px solid #cfddd2;padd
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(page, encoding="utf-8")
     articles.append((slug, date))
+    index_articles.append({
+        "slug": slug,
+        "file": p.name,
+        "path": f"content/articles/{p.name}",
+        "frontmatter": {k: (str(v) if v is not None else "") for k, v in fm.items()},
+    })
 
 urls = [f"  <url><loc>{SITE}/</loc></url>"] + [
     f"  <url><loc>{SITE}/articles/{s}/</loc><lastmod>{d}</lastmod></url>"
@@ -167,4 +174,10 @@ urls = [f"  <url><loc>{SITE}/</loc></url>"] + [
     + "\n".join(urls) + "\n</urlset>\n", encoding="utf-8")
 (ROOT / "robots.txt").write_text(
     f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
-print(f"generated {len(articles)} article pages + sitemap + robots")
+# Same-origin article index: the homepage reads this first so it does
+# not depend on the GitHub API (rate limits silently hid new articles).
+(ROOT / "content/index.json").write_text(
+    json.dumps({"generated": "build_seo.py", "count": len(index_articles),
+                "articles": index_articles}, ensure_ascii=False, indent=1),
+    encoding="utf-8")
+print(f"generated {len(articles)} article pages + sitemap + robots + content/index.json")
