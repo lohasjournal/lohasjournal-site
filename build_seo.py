@@ -145,6 +145,7 @@ for p in sorted((ROOT / "content/articles").glob("*.md")):
 main{{max-width:760px;margin:0 auto;padding:28px 20px 60px}}img{{max-width:100%;height:auto;border-radius:14px}}
 a{{color:#0b6e4f}}header,footer{{max-width:760px;margin:0 auto;padding:18px 20px}}
 .cta{{display:inline-block;background:#0b6e4f;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;margin:18px 0}}
+figcaption,p>em{{font-size:.72rem;color:#999;line-height:1.5}}
 table{{border-collapse:collapse;width:100%}}td,th{{border:1px solid #cfddd2;padding:8px}}</style></head>
 <body><header><a href="{SITE}/">樂活帶你玩</a>・分享旅遊知識與旅遊樂趣</header>
 <main><h1>{html.escape(title)}</h1><p>{html.escape(summary)}</p>
