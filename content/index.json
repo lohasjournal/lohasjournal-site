@@ -1,0 +1,749 @@
+{
+ "generated": "build_seo.py",
+ "count": 55,
+ "articles": [
+  {
+   "slug": "corporate-travel-guide",
+   "file": "corporate-travel-guide.md",
+   "path": "content/articles/corporate-travel-guide.md",
+   "frontmatter": {
+    "title": "企業旅遊與員工旅遊怎麼安排？樂活旅遊的企業包團服務",
+    "category": "旅遊知識",
+    "summary": "員工旅遊、企業獎勵旅遊、公司團建，企業旅遊規劃流程、預算與樂活旅遊服務完整說明。",
+    "tour_url": "https://www.lohastravel.com.tw/"
+   }
+  },
+  {
+   "slug": "corporate-trip-ideas",
+   "file": "corporate-trip-ideas.md",
+   "path": "content/articles/corporate-trip-ideas.md",
+   "frontmatter": {
+    "title": "企業旅遊目的地怎麼選？依人數、預算、季節挑員工旅遊地點",
+    "category": "旅遊知識",
+    "summary": "員工旅遊去哪裡？依公司人數、預算、季節與旅遊目的，國內外目的地與獎勵旅遊的挑選方法一次整理。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sunrise_in_Alishan.jpg/1280px-Sunrise_in_Alishan.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "corporate-trip-quote",
+   "file": "corporate-trip-quote.md",
+   "path": "content/articles/corporate-trip-quote.md",
+   "frontmatter": {
+    "title": "員工旅遊報價包含什麼？報價單怎麼看、比價不踩雷完整說明",
+    "category": "旅遊知識",
+    "summary": "員工旅遊報價單上的交通、住宿、餐食、保險、領隊到底包含什麼？人資主辦人看懂報價、公平比價的完整指南。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Chatan_Sunset_Beach_and_The_Beach_Tower_Okinawa.JPG/1280px-Chatan_Sunset_Beach_and_The_Beach_Tower_Okinawa.JPG",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "europe-austria-czech",
+   "file": "europe-austria-czech.md",
+   "path": "content/articles/europe-austria-czech.md",
+   "frontmatter": {
+    "title": "輕奢奧捷 10 日：哈修塔特湖區、CK 小鎮、鹽洞探險與布拉格連泊二晚",
+    "category": "樂活提案",
+    "summary": "三晚五星飯店、九大特色料理，串起維也納、哈修塔特、庫倫洛夫與布拉格；2027 年 4 月長榮直飛維也納，第一次玩中歐就走經典中的經典。",
+    "cover": "https://images.pexels.com/photos/29421658/pexels-photo-29421658.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "tour_code": "CZV10BR270406V",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?CZV10BR270406V",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "slug": "europe-danube-river-cruise",
+   "file": "europe-danube-river-cruise.md",
+   "path": "content/articles/europe-danube-river-cruise.md",
+   "frontmatter": {
+    "title": "多瑙河河輪10日：布達佩斯國會大廈夜色、維也納、瓦豪河谷與梅爾克修道院",
+    "category": "樂活提案",
+    "date": "2026-12-19",
+    "summary": "從布達佩斯登船，沿多瑙河航向布拉提斯拉瓦、維也納、瓦豪河谷、梅爾克與帕紹，八天七夜河上旅程的景點深度介紹與河輪旅人經驗。",
+    "cover": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest_Night_Parlament_1.jpg?width=1280",
+    "tour_code": "NBU10270716A",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?NBU10270716A"
+   }
+  },
+  {
+   "slug": "europe-first-trip",
+   "file": "europe-first-trip.md",
+   "path": "content/articles/europe-first-trip.md",
+   "frontmatter": {
+    "title": "第一次去歐洲怎麼選？西歐經典、南歐陽光與中東歐老城，一次看懂",
+    "category": "旅遊知識",
+    "summary": "第一次歐洲旅行不必貪心跑遍全洲。依興趣、季節、天數與預算概念，選一條最適合自己的路線：西歐經典、南歐海島，或中東歐老城。",
+    "cover": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1280&q=80&auto=format&fit=crop",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "europe-italy",
+   "file": "europe-italy.md",
+   "path": "content/articles/europe-italy.md",
+   "frontmatter": {
+    "title": "義大利13日：威尼斯夜宿、佛羅倫斯、羅馬與卡布里島，夢幻環遊",
+    "category": "樂活提案",
+    "summary": "夜宿威尼斯島上、佛羅倫斯文藝復興、羅馬競技場、梵蒂岡、天空之城、比薩斜塔與卡布里島藍洞，義大利13日景點深度介紹與旅人經驗。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Grand_Canal_Santa_Maria_della_Salute_Vaporetto_Gondola_Venice_01.jpg/1280px-Grand_Canal_Santa_Maria_della_Salute_Vaporetto_Gondola_Venice_01.jpg",
+    "tour_code": "ITY13BR270117LW",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?ITY13BR270117LW"
+   }
+  },
+  {
+   "slug": "europe-jungfrau-railway",
+   "file": "europe-jungfrau-railway.md",
+   "path": "content/articles/europe-jungfrau-railway.md",
+   "frontmatter": {
+    "title": "少女峰鐵道小故事：挖了16年山洞，只為把火車開上歐洲之巔",
+    "category": "旅遊知識",
+    "summary": "1896年動工、鑽進艾格峰肚子裡的少女峰鐵道，載著旅人抵達海拔3454公尺的歐洲最高車站，看冰宮與阿萊奇冰川。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Komposition_der_Jungfraubahn_vor_M%C3%B6nch_und_Jungfrau.jpg/1280px-Komposition_der_Jungfraubahn_vor_M%C3%B6nch_und_Jungfrau.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "europe-netherlands-belgium-france",
+   "file": "europe-netherlands-belgium-france.md",
+   "path": "content/articles/europe-netherlands-belgium-france.md",
+   "frontmatter": {
+    "title": "法比荷 8 日：庫肯霍夫鬱金香、羅浮宮與三段遊船的春日歐洲",
+    "category": "樂活提案",
+    "summary": "巴黎進、阿姆斯特丹出，羅浮宮中文導覽、塞納河與羊角村、阿姆斯特丹運河三遊船，布魯日、布魯塞爾大廣場、蒙馬特，再趕上庫肯霍夫鬱金香花季，法國、比利時、荷蘭一次走完的春天經典線。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Keukenhof2.jpg/1280px-Keukenhof2.jpg",
+    "tour_code": "HBF08BR270321PA",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?HBF08BR270321PA",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "slug": "europe-nordic-aurora",
+   "file": "europe-nordic-aurora.md",
+   "path": "content/articles/europe-nordic-aurora.md",
+   "frontmatter": {
+    "title": "夢幻北歐極光 12 日：玻璃極光屋、破冰船、帝王蟹與巴黎鐵塔晚宴",
+    "category": "樂活提案",
+    "summary": "2027 年 2 月長榮直飛巴黎，深入芬蘭雪地住玻璃極光屋、搭破冰船與極光列車、捕撈帝王蟹、玩狗拉雪橇與雪上摩托車，再回巴黎看艾菲爾鐵塔，一趟收集北歐冬天的全部夢想清單。",
+    "cover": "https://images.pexels.com/photos/36628426/pexels-photo-36628426.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "tour_code": "EUN12BR270206PAK",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?EUN12BR270206PAK",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "slug": "europe-rhine-river-cruise",
+   "file": "europe-rhine-river-cruise.md",
+   "path": "content/articles/europe-rhine-river-cruise.md",
+   "frontmatter": {
+    "title": "萊茵河河輪10日：巴塞爾啟航、史特拉斯堡、羅蕾萊與科隆大教堂，住在船上玩歐洲",
+    "category": "樂活提案",
+    "date": "2026-12-19",
+    "summary": "八天七夜萊茵河河上之旅：巴塞爾登船、弗萊堡、史特拉斯堡、海德堡、呂德斯海姆纜車、世界遺產萊茵河谷、科布倫茲、科隆大教堂與烏特勒支，景點深度介紹與河輪旅人經驗。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Cologne_-_Panoramic_Image_of_the_old_town_at_dusk.jpg/1280px-Cologne_-_Panoramic_Image_of_the_old_town_at_dusk.jpg",
+    "tour_code": "AMB10271022A",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?AMB10271022A"
+   }
+  },
+  {
+   "slug": "europe-river-cruise-guide",
+   "file": "europe-river-cruise-guide.md",
+   "path": "content/articles/europe-river-cruise-guide.md",
+   "frontmatter": {
+    "title": "歐洲河輪完全指南：萊茵、多瑙、塞納、隆河、杜羅怎麼選？艙房、季節、水位與預算一次看懂",
+    "category": "旅遊知識",
+    "date": "2026-12-19",
+    "summary": "河輪和海輪差在哪？五大河系、船公司、法式陽台艙、鬱金香與聖誕市集季節、水位風險、岸上行程、小費與打包，第一次搭歐洲河輪前最完整的一篇。",
+    "cover": "/images/uploads/emerald-luna.jpg",
+    "tour_url": "https://www.lohastravel.com.tw/"
+   }
+  },
+  {
+   "slug": "europe-switzerland",
+   "file": "europe-switzerland.md",
+   "path": "content/articles/europe-switzerland.md",
+   "frontmatter": {
+    "title": "瑞士雙峰10日：馬特洪峰、白朗峰與冰河列車路線，歐洲山岳的經典",
+    "category": "樂活提案",
+    "summary": "馬特洪峰高納葛拉特登山火車、白朗峰南針峰纜車、冰河列車路線國鐵、聖加侖修道院與西庸古堡，瑞士10日景點深度介紹與旅人經驗。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterhorn%2C_March_2019_%2801%29.jpg/1280px-Matterhorn%2C_March_2019_%2801%29.jpg",
+    "tour_code": "SWS10BR270113PAK",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?SWS10BR270113PAK"
+   }
+  },
+  {
+   "slug": "graduation-trip-budget",
+   "file": "graduation-trip-budget.md",
+   "path": "content/articles/graduation-trip-budget.md",
+   "frontmatter": {
+    "title": "畢業旅行預算怎麼抓？人數、天數、目的地一次拆給你看",
+    "category": "旅遊知識",
+    "summary": "畢旅預算不是喊一個總價就好：從人數、天數、目的地拆解成本，看懂隱藏費用，省錢不踩雷。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Okinawa_beach_2.jpg/1280px-Okinawa_beach_2.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "graduation-trip-guide",
+   "file": "graduation-trip-guide.md",
+   "path": "content/articles/graduation-trip-guide.md",
+   "frontmatter": {
+    "title": "畢業旅行去哪玩？大學生畢旅規劃與樂活旅遊提案",
+    "category": "旅遊知識",
+    "summary": "日本、韓國、泰國畢業旅行熱門選擇，預算、季節、行程安排與樂活旅遊畢旅包團一次看懂。",
+    "tour_url": "https://www.lohastravel.com.tw/"
+   }
+  },
+  {
+   "slug": "graduation-trip-planning",
+   "file": "graduation-trip-planning.md",
+   "path": "content/articles/graduation-trip-planning.md",
+   "frontmatter": {
+    "title": "畢業旅行規劃流程：從揪團投票到出發，主揪不崩潰指南",
+    "category": "旅遊知識",
+    "summary": "畢旅主揪最怕的不是排行程，而是揪團、投票、收款、保險一路出包。這篇把流程拆成時間軸，一步步照做。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg/1280px-Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "group-tour-checklist",
+   "file": "group-tour-checklist.md",
+   "path": "content/articles/group-tour-checklist.md",
+   "frontmatter": {
+    "title": "團體旅遊出發前檢查清單：證件、保險、收款與集合，主辦人照著做",
+    "category": "旅遊知識",
+    "summary": "團體旅遊出發前最怕漏東漏西。這份清單依時間軸整理證件、保險、收款、名單與集合事項，主辦人逐項打勾就能安心出發。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Taiwan_Taoyuan_International_Airport_Terminal_2_Check-in_Hall_20200815.jpg/1280px-Taiwan_Taoyuan_International_Airport_Terminal_2_Check-in_Hall_20200815.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "group-tour-vs-custom",
+   "file": "group-tour-vs-custom.md",
+   "path": "content/articles/group-tour-vs-custom.md",
+   "frontmatter": {
+    "title": "包團和跟團差別在哪？價格、彈性與適合誰，一次看懂",
+    "category": "旅遊知識",
+    "summary": "同樣是團體旅遊，包團與跟團在價格算法、行程彈性、成團方式與適合對象上完全不同。這篇用表格與情境，幫主辦人選對方式。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Norwegian_tour_group_being_led_by_guide_at_Temple_of_Heaven.jpg/1280px-Norwegian_tour_group_being_led_by_guide_at_Temple_of_Heaven.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "group-travel-guide",
+   "file": "group-travel-guide.md",
+   "path": "content/articles/group-travel-guide.md",
+   "frontmatter": {
+    "title": "團體旅遊怎麼規劃？樂活旅遊（樂活旅行社）的包團提案",
+    "category": "旅遊知識",
+    "summary": "家族旅遊、社團出遊、公司團體，團體旅遊規劃重點、流程與樂活旅遊的客製包團服務。",
+    "tour_url": "https://www.lohastravel.com.tw/"
+   }
+  },
+  {
+   "slug": "japan-arashiyama-train",
+   "file": "japan-arashiyama-train.md",
+   "path": "content/articles/japan-arashiyama-train.md",
+   "frontmatter": {
+    "title": "嵐山小火車小故事：被廢棄的鐵路，變成京都最浪漫的25分鐘",
+    "category": "旅遊知識",
+    "summary": "嵯峨野觀光鐵道原是JR舊線，廢線後重生為沿保津川峽谷慢行的小火車，櫻花、楓紅與無窗車廂都是它的名片。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/JR_West_DE10_1156_hauling_Sagano_torokko.jpg/1280px-JR_West_DE10_1156_hauling_Sagano_torokko.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "slug": "japan-enoden-story",
+   "file": "japan-enoden-story.md",
+   "path": "content/articles/japan-enoden-story.md",
+   "frontmatter": {
+    "title": "江之電小故事：沿著湘南海岸跑了一百多年的綠色電車",
+    "category": "旅遊知識",
+    "summary": "從鎌倉高校前平交道、極樂寺站到民宅間穿行的腰越街道，認識這條1902年通車、把海與日常連在一起的江之電。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Enoden_and_Shonan_sea_001.jpg/1280px-Enoden_and_Shonan_sea_001.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "japan-fushimi-inari-story",
+   "file": "japan-fushimi-inari-story.md",
+   "path": "content/articles/japan-fushimi-inari-story.md",
+   "frontmatter": {
+    "title": "伏見稻荷大社小故事：一萬座鳥居，是人們把願望排成了隧道",
+    "category": "旅遊知識",
+    "summary": "京都伏見稻荷大社的千本鳥居不是裝飾，而是江戶時代以來人們許願與還願的奉納；從狐狸使者、輕重石到稻荷山四公里巡禮，慢慢走懂這座總本宮。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Fushimi_Inari-taisha_senbon-torii%2C_August_2019.jpg/1280px-Fushimi_Inari-taisha_senbon-torii%2C_August_2019.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-24"
+   }
+  },
+  {
+   "slug": "japan-hokkaido-winter",
+   "file": "japan-hokkaido-winter.md",
+   "path": "content/articles/japan-hokkaido-winter.md",
+   "frontmatter": {
+    "title": "北海道經典 5 日：函館夜景、小樽浪漫與企鵝遊行",
+    "category": "樂活提案",
+    "summary": "函館百萬夜景、浪漫小樽、洞爺湖彩燈隧道、尼克斯海洋公園企鵝遊行與螃蟹溫泉，北海道第一次去就完整的經典路線。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Mount-Hakodate_Night-view.jpg/1280px-Mount-Hakodate_Night-view.jpg",
+    "tour_code": "SPK05BR270315BY",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?SPK05BR270315BY",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "slug": "japan-kanto-fuji",
+   "file": "japan-kanto-fuji.md",
+   "path": "content/articles/japan-kanto-fuji.md",
+   "frontmatter": {
+    "title": "關東全覽 5 日：富士山大石公園、輕井澤白絲瀑布、川越小江戶與箱根水上鳥居",
+    "category": "樂活提案",
+    "summary": "雙溫泉飯店、螃蟹吃到飽、採果樂，串起川越、輕井澤、富士五湖、箱根與淺草的關東經典路線，第一次玩東京近郊就完整。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mount_Fuji_from_Oishi_Park.jpg/1280px-Mount_Fuji_from_Oishi_Park.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "japan-okinawa-classic",
+   "file": "japan-okinawa-classic.md",
+   "path": "content/articles/japan-okinawa-classic.md",
+   "frontmatter": {
+    "title": "經典沖繩 4 日半自助：海洋博與美麗海水族館、古宇利大橋、玉泉洞，留 1 天給自己",
+    "category": "樂活提案",
+    "summary": "跟團走完沖繩南北經典景點，再留 1 日自由活動加單軌券自己逛那霸；長榮早去午回，第一次玩沖繩、帶爸媽小孩都好上手。",
+    "cover": "https://images.pexels.com/photos/19730422/pexels-photo-19730422/free-photo-of-heart-shaped-rocks-at-kouri-island-okinawa-japan.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    "tour_code": "OKA04BR270105V",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?OKA04BR270105V",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "slug": "japan-shirakawago-story",
+   "file": "japan-shirakawago-story.md",
+   "path": "content/articles/japan-shirakawago-story.md",
+   "frontmatter": {
+    "title": "白川鄉合掌村小故事：雙手合十的屋頂，是雪國人一起撐起來的",
+    "category": "旅遊知識",
+    "summary": "岐阜山裡的合掌造聚落，屋頂陡得像雙手合十祈禱。它不只是世界遺產照片裡的童話村，更是一個至今有人住、有人換屋頂、有人守著規矩過日子的真實村莊。",
+    "cover": "https://images.pexels.com/photos/31362648/pexels-photo-31362648/free-photo-of-traditional-gassho-zukuri-houses-in-shirakawa-go.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "slug": "kansai-winter",
+   "file": "kansai-winter.md",
+   "path": "content/articles/kansai-winter.md",
+   "frontmatter": {
+    "title": "關西 5 日：滋賀戲雪、清水寺、奈良小鹿與草莓",
+    "category": "樂活提案",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kiyomizu-dera%2C_Kyoto%2C_November_2016_-01.jpg/1280px-Kiyomizu-dera%2C_Kyoto%2C_November_2016_-01.jpg",
+    "summary": "滋賀雪樂園戲雪、新鮮草莓、清水寺與奈良小鹿，關西冬天深度介紹。",
+    "tour_code": "OSA05BR270115CH",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?OSA05BR270115CH",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "slug": "korea-busan-classic",
+   "file": "korea-busan-classic.md",
+   "path": "content/articles/korea-busan-classic.md",
+   "frontmatter": {
+    "title": "釜山5日：海東龍宮寺、天空膠囊列車、甘川洞與樂天世界，海港城市的冬天",
+    "category": "樂活提案",
+    "summary": "不走人蔘保肝的經典釜山五日：海東龍宮寺、青沙浦天空步道、海雲台夜市、甘川洞文化村與烤貝吃到飽，景點深度介紹與旅人經驗。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Haedong_Yonggungsa_Temple_near_Busan.jpg/1280px-Haedong_Yonggungsa_Temple_near_Busan.jpg",
+    "tour_code": "PUS05BX270101J",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?PUS05BX270101J"
+   }
+  },
+  {
+   "slug": "korea-busan-ski",
+   "file": "korea-busan-ski.md",
+   "path": "content/articles/korea-busan-ski.md",
+   "frontmatter": {
+    "title": "高雄出發釜山滑雪趣 5 天：新手滑雪、長腳蟹吃到飽與白淺灘海景",
+    "category": "樂活提案",
+    "summary": "高雄出發的釜山冬天五天：第一次滑雪怎麼玩不怕跌、長腳蟹吃到飽、白淺灘文化村與南浦洞逛街，景點深度介紹與旅人經驗。",
+    "cover": "/images/uploads/busan-gwangalli.jpg",
+    "tour_code": "PUS057C270131CK",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?PUS057C270131CK",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "slug": "korea-gamcheon-village",
+   "file": "korea-gamcheon-village.md",
+   "path": "content/articles/korea-gamcheon-village.md",
+   "frontmatter": {
+    "title": "甘川洞文化村小故事：釜山山坡上，彩色房子背後的眼淚與重生",
+    "category": "旅遊知識",
+    "summary": "從韓戰難民的山坡聚落，到藝術家進駐的彩色村莊，甘川洞是釜山最上鏡、也最有故事的一面山坡。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Colorful_houses_in_Gamcheon_Culture_Village_at_sunset_in_Busan_South_Korea.jpg/1280px-Colorful_houses_in_Gamcheon_Culture_Village_at_sunset_in_Busan_South_Korea.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "slug": "korea-gwangjang-market",
+   "file": "korea-gwangjang-market.md",
+   "path": "content/articles/korea-gwangjang-market.md",
+   "frontmatter": {
+    "title": "廣藏市場小故事：首爾百年市場裡，一張煎餅的香氣",
+    "category": "旅遊知識",
+    "date": "2026-12-21",
+    "summary": "1905 年開市的廣藏市場，是首爾最有生活感的百年市場：綠豆煎餅、生牛肉、麻藥飯捲與韓服布料，逛吃之間看見韓國人的日常。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Gwangjang_Market%2C_Seoul_02.jpg/1280px-Gwangjang_Market%2C_Seoul_02.jpg",
+    "tour_code": "",
+    "tour_url": ""
+   }
+  },
+  {
+   "slug": "korea-jeju-blue",
+   "file": "korea-jeju-blue.md",
+   "path": "content/articles/korea-jeju-blue.md",
+   "frontmatter": {
+    "title": "濟州5日：史努比庭園、羊駝牧場、亂打秀與烤白帶魚，藍調時光的海島假期",
+    "category": "樂活提案",
+    "summary": "不進人蔘保肝的濟州五日：史努比庭園、雪綠茶博物館、漢潭海岸咖啡街、漢拏樹木園夜市與黑豬肉，景點深度介紹與旅人經驗。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Osulloc_Tea_Museum_%26_Fields%2C_Jeju.jpg/1280px-Osulloc_Tea_Museum_%26_Fields%2C_Jeju.jpg",
+    "tour_code": "CJU05ZE270120WG",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?CJU05ZE270120WG"
+   }
+  },
+  {
+   "slug": "kyushu-winter",
+   "file": "kyushu-winter.md",
+   "path": "content/articles/kyushu-winter.md",
+   "frontmatter": {
+    "title": "九州 5 日：黑川溫泉街、湯布院、柳川遊船與草莓螃蟹的冬天",
+    "category": "樂活提案",
+    "summary": "黑川溫泉、湯布院金鱗湖、柳川遊船、熊本草莓採果與螃蟹吃到飽，九州冬天深度攻略。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kurokawa-Onsen_Light-up.jpg/1280px-Kurokawa-Onsen_Light-up.jpg",
+    "tour_code": "KMJ05JX270117WE",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?KMJ05JX270117WE"
+   }
+  },
+  {
+   "slug": "onsen-trivia",
+   "file": "onsen-trivia.md",
+   "path": "content/articles/onsen-trivia.md",
+   "frontmatter": {
+    "title": "為什麼冬天泡溫泉特別療癒？",
+    "category": "旅遊知識",
+    "summary": "冷熱交替、雪景與蒸氣，冬天泡湯的療癒感從哪裡來，溫泉禮儀與泡湯技巧一次看懂。",
+    "tour_code": "HNA05JX270316CW",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?HNA05JX270316CW"
+   }
+  },
+  {
+   "slug": "penghu-north-west",
+   "file": "penghu-north-west.md",
+   "path": "content/articles/penghu-north-west.md",
+   "frontmatter": {
+    "title": "澎湖3日北環西嶼：跨海大橋、二崁古厝與摩西分海",
+    "date": "2026-12-19",
+    "category": "樂活提案",
+    "summary": "澎湖跨海大橋、大菓葉玄武岩、二崁古厝、奎壁山摩西分海與馬公天后宮，菊島北環與西嶼深度攻略。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Penghu_Great_Bridge_20150619.jpg/1280px-Penghu_Great_Bridge_20150619.jpg",
+    "tour_code": "MZG03B7261205HL",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?MZG03B7261205HL"
+   }
+  },
+  {
+   "slug": "penghu-south-islands",
+   "file": "penghu-south-islands.md",
+   "path": "content/articles/penghu-south-islands.md",
+   "frontmatter": {
+    "title": "澎湖南海跳島：七美雙心石滬、望安與吉貝沙尾",
+    "date": "2026-12-19",
+    "category": "樂活提案",
+    "summary": "七美雙心石滬、望安綠蠵龜與花宅古厝、吉貝沙尾與水上活動，澎湖離島跳島深度攻略。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Double-Heart_of_Stacked_Stones_20150721.jpg/1280px-Double-Heart_of_Stacked_Stones_20150721.jpg",
+    "tour_code": "MZG03B7261205HL",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?MZG03B7261205HL"
+   }
+  },
+  {
+   "slug": "singapore-hawker-story",
+   "file": "singapore-hawker-story.md",
+   "path": "content/articles/singapore-hawker-story.md",
+   "frontmatter": {
+    "title": "新加坡小販中心小故事：麥士威的海南雞飯，與一包紙巾的默契",
+    "category": "旅遊知識",
+    "summary": "從列入 UNESCO 非物質文化遺產的小販文化，到麥士威熟食中心天天海南雞飯的排隊人潮，認識新加坡最日常、也最迷人的吃飯方式。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maxwell_Food_Centre.jpg/960px-Maxwell_Food_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240329172924",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "strawberry-season",
+   "file": "strawberry-season.md",
+   "path": "content/articles/strawberry-season.md",
+   "frontmatter": {
+    "title": "草莓季到了：日本草莓為什麼這麼甜？",
+    "category": "旅遊知識",
+    "summary": "甘王、紅臉頰、淡雪，認識日本草莓品種、產季與採果樂趣，九州草莓行程提案。",
+    "tour_code": "KMJ05JX270117WE",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?KMJ05JX270117WE"
+   }
+  },
+  {
+   "slug": "taiwan-alishan-railway",
+   "file": "taiwan-alishan-railway.md",
+   "path": "content/articles/taiwan-alishan-railway.md",
+   "frontmatter": {
+    "title": "阿里山森林鐵路小故事：爬了一百多年的紅色小火車",
+    "category": "旅遊知識",
+    "summary": "從嘉義平原爬上海拔兩千多公尺的阿里山，之字形、螺旋與神木，認識這條1912年通車的百年登山鐵道。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Alishan_Taiwan_Alishan-Forest-Railway-01.jpg/1280px-Alishan_Taiwan_Alishan-Forest-Railway-01.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "taiwan-jiufen-story",
+   "file": "taiwan-jiufen-story.md",
+   "path": "content/articles/taiwan-jiufen-story.md",
+   "frontmatter": {
+    "title": "九份山城小故事：金子挖完了，燈籠還亮著",
+    "category": "旅遊知識",
+    "summary": "從九份地名的兩種說法、1890年代淘金熱到昇平戲院與豎崎路三百多階，認識這座因金而興、因電影重生的山城。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Jiufen%2C_November_27%2C_2024_-_003.jpg/1280px-Jiufen%2C_November_27%2C_2024_-_003.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "slug": "taiwan-matsu-islands",
+   "file": "taiwan-matsu-islands.md",
+   "path": "content/articles/taiwan-matsu-islands.md",
+   "frontmatter": {
+    "title": "馬祖全覽5日：南北竿、東西莒、東引與大坵梅花鹿，芹壁下午茶到國之北疆",
+    "date": "2026-12-23",
+    "category": "樂活提案",
+    "summary": "一次走完馬祖四鄉五島再加大坵：南竿北海坑道、北竿芹壁石屋與下午茶、東引安東坑道與國之北疆、東莒東犬燈塔、西莒海蝕地景、大坵梅花鹿，夜裡還有機會尋藍眼淚或踩星砂。2027年3月24日松山出發5日聯營團體，價格、成團與天候提醒一次看懂。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Qinbi_Village_2024-09-11.jpg/1280px-Qinbi_Village_2024-09-11.jpg",
+    "tour_code": "LZN05B7270324V",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?LZN05B7270324V"
+   }
+  },
+  {
+   "slug": "taiwan-winter-map",
+   "file": "taiwan-winter-map.md",
+   "path": "content/articles/taiwan-winter-map.md",
+   "frontmatter": {
+    "title": "台灣冬天放空地圖",
+    "category": "季節時刻",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sunrise_in_Alishan.jpg/1280px-Sunrise_in_Alishan.jpg",
+    "summary": "山上雲海、溫泉小鎮、海邊小鎮、老街散步，台灣冬天放空的四種方式與私房景點。"
+   }
+  },
+  {
+   "slug": "thailand-bangkok-pattaya",
+   "file": "thailand-bangkok-pattaya.md",
+   "path": "content/articles/thailand-bangkok-pattaya.md",
+   "frontmatter": {
+    "title": "曼谷芭達雅5日：黎明寺、遊艇派對、夜市與泰式按摩的浪漫假期",
+    "category": "樂活提案",
+    "summary": "曼谷喬德夜市、黎明寺、芭達雅遊艇DJ派對與泰式按摩，第一次去泰國最熱鬧也最放鬆的五天，景點深度介紹與旅人經驗。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Jodd_Fairs_DanNeramit_2023-05-03.jpg/1280px-Jodd_Fairs_DanNeramit_2023-05-03.jpg",
+    "tour_code": "BKK05JX270113LB",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?BKK05JX270113LB"
+   }
+  },
+  {
+   "slug": "thailand-chiangmai-chiangrai",
+   "file": "thailand-chiangmai-chiangrai.md",
+   "path": "content/articles/thailand-chiangmai-chiangrai.md",
+   "frontmatter": {
+    "title": "清邁清萊雙城6日：白廟、金三角、大象保育營與泰北慢旅",
+    "category": "樂活提案",
+    "summary": "清萊白廟、金三角遊船、清邁雙龍寺、大象保育營與泰式料理教學，泰北慢旅六天，景點深度介紹與旅人經驗。",
+    "cover": "/images/uploads/chiangmai-elephants.jpg",
+    "tour_code": "CNX06FD270216S",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?CNX06FD270216S"
+   }
+  },
+  {
+   "slug": "thailand-hua-hin",
+   "file": "thailand-hua-hin.md",
+   "path": "content/articles/thailand-hua-hin.md",
+   "frontmatter": {
+    "title": "華欣旅遊指南：泰國皇室的海邊小鎮，海灘、夜市與火車站的慢旅行",
+    "category": "旅遊知識",
+    "summary": "離曼谷約三小時的華欣，是泰國皇室的避暑地。長長的海灘、紅白火車站、夜市海鮮與三百峰考龍穴，適合想慢下來的旅人。",
+    "cover": "https://images.unsplash.com/photo-1651377001727-ef3a8ef0872d?w=1280&q=80&auto=format&fit=crop",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "thailand-maeklong-market",
+   "file": "thailand-maeklong-market.md",
+   "path": "content/articles/thailand-maeklong-market.md",
+   "frontmatter": {
+    "title": "美功鐵道市場小故事：火車開進菜市場，攤販收傘的泰國日常",
+    "category": "旅遊知識",
+    "summary": "曼谷近郊夜功府的美功鐵道市場，火車每天穿過攤位之間，攤販收傘、收攤、再若無其事擺回來——這不是表演，是他們的生活。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Maeklong_Railway_Market_%287996361646%29.jpg/1280px-Maeklong_Railway_Market_%287996361646%29.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "tohoku-ginzan",
+   "file": "tohoku-ginzan.md",
+   "path": "content/articles/tohoku-ginzan.md",
+   "frontmatter": {
+    "title": "東北雪國：銀山溫泉、森吉山樹冰與秋田雪境鐵道",
+    "category": "樂活提案",
+    "summary": "銀山溫泉雪夜、森吉山樹冰、秋田內陸鐵道與松島遊船，東北冬天最夢幻的五天，景點深度介紹與旅人經驗。",
+    "cover": "/images/uploads/ginzan-onsen-paid.jpg",
+    "tour_code": "HNA05JX270316CW",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?HNA05JX270316CW"
+   }
+  },
+  {
+   "slug": "usa-guam",
+   "file": "usa-guam.md",
+   "path": "content/articles/usa-guam.md",
+   "frontmatter": {
+    "title": "關島自由行 5 日：杜夢灣、戀人岬與查莫洛文化，春節包機買一送一怎麼玩",
+    "category": "樂活提案",
+    "summary": "杜夢灣白沙、戀人岬傳說、查莫洛夜市與南島美食，關島圓山酒店自由行五日深度介紹，含買一送一條件說明。",
+    "cover": "/images/uploads/guam-cover.jpg",
+    "tour_code": "GUM05JX270202A",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?GUM05JX270202A",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "slug": "usa-los-angeles",
+   "file": "usa-los-angeles.md",
+   "path": "content/articles/usa-los-angeles.md",
+   "frontmatter": {
+    "title": "洛杉磯漫遊7日：聖塔莫尼卡、好萊塢與棕櫚泉高空纜車",
+    "date": "2026-12-19",
+    "category": "樂活提案",
+    "summary": "跟團半自助走洛杉磯：聖塔莫尼卡海邊、好萊塢星光大道、葛瑞菲斯天文台與棕櫚泉旋轉纜車，加州陽光深度攻略。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Santa_Monica_Pier_Sunset.jpg/1280px-Santa_Monica_Pier_Sunset.jpg",
+    "tour_code": "USW07JX261225PAKA",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?USW07JX261225PAKA"
+   }
+  },
+  {
+   "slug": "usa-phoenix-west",
+   "file": "usa-phoenix-west.md",
+   "path": "content/articles/usa-phoenix-west.md",
+   "frontmatter": {
+    "title": "星宇直飛鳳凰城美西雙城 8 日：羚羊峽谷秘境、聖多納紅岩小鎮與兩大國家公園",
+    "category": "樂活提案",
+    "summary": "2027 年 2 月 4 日出發，搭星宇直飛鳳凰城，走進羚羊峽谷的光影石壁、聖多納紅岩小鎮與兩大國家公園，一次看懂亞利桑那沙漠的壯闊與溫柔。",
+    "cover": "https://images.pexels.com/photos/2537639/pexels-photo-2537639.jpeg?auto=compress&w=1280",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "slug": "usa-seattle-rockies",
+   "file": "usa-seattle-rockies.md",
+   "path": "content/articles/usa-seattle-rockies.md",
+   "frontmatter": {
+    "title": "美加雙城10日：西雅圖、溫哥華與洛磯山脈雪國",
+    "date": "2026-12-19",
+    "category": "樂活提案",
+    "summary": "西雅圖咖啡香、溫哥華史丹利公園、洛磯山脈國家公園與班夫硫磺山纜車，冬天美加西深度攻略。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1_lake_louise_pano_2019.jpg/1280px-1_lake_louise_pano_2019.jpg",
+    "tour_code": "ACW10JX270122PAKB",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?ACW10JX270122PAKB"
+   }
+  },
+  {
+   "slug": "vietnam-danang",
+   "file": "vietnam-danang.md",
+   "path": "content/articles/vietnam-danang.md",
+   "frontmatter": {
+    "title": "中越峴港6日：黃金佛手橋、會安燈籠古鎮與峰牙洞，中越四城一次玩透",
+    "category": "樂活提案",
+    "summary": "巴拿山黃金橋、會安古鎮、順化皇城、峰牙洞觀光船與峴港海鮮饗宴，樂活旅遊中越峴港6日景點深度介紹與旅人經驗。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Golden_Bridge_at_Ba_Na_Hills_20250718.jpg/1280px-Golden_Bridge_at_Ba_Na_Hills_20250718.jpg",
+    "tour_code": "DAD06VU270305CK",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?DAD06VU270305CK"
+   }
+  },
+  {
+   "slug": "vietnam-halong-bay",
+   "file": "vietnam-halong-bay.md",
+   "path": "content/articles/vietnam-halong-bay.md",
+   "frontmatter": {
+    "title": "香逢雙龍灣 6 日：下龍灣海豚號、陸龍灣舟遊與河內藝術列車",
+    "category": "樂活提案",
+    "summary": "台中出發的北越雙龍灣之旅：下龍灣石灰岩海灣、陸龍灣河上喀斯特、五城門藝術列車與廣富球製香村，景點深度介紹與旅人貼士。",
+    "cover": "/images/uploads/halong-cover.jpg",
+    "tour_code": "HAN06VJ270213AQ",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?HAN06VJ270213AQ",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "slug": "vietnam-sapa",
+   "file": "vietnam-sapa.md",
+   "path": "content/articles/vietnam-sapa.md",
+   "frontmatter": {
+    "title": "北越沙壩5日：雲霧梯田、番西邦峰與法式山城，越南最涼爽的仙境",
+    "category": "樂活提案",
+    "summary": "沙壩梯田、番西邦纜車、龍雲玻璃橋、貓貓村與河內還劍湖，樂活旅遊北越沙壩5日景點深度介紹與旅人經驗。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rice_terraces_in_Sapa%2C_Vietnam.jpg/1280px-Rice_terraces_in_Sapa%2C_Vietnam.jpg",
+    "tour_code": "HAN05JX261230A",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?HAN05JX261230A"
+   }
+  },
+  {
+   "slug": "vietnam-train-street",
+   "file": "vietnam-train-street.md",
+   "path": "content/articles/vietnam-train-street.md",
+   "frontmatter": {
+    "title": "河內火車街小故事：火車貼著咖啡桌開過去的日常",
+    "category": "旅遊知識",
+    "summary": "法國殖民時代留下的鐵路穿過河內老城，民宅門口就是軌道；火車來時收起桌椅、過後再擺回來，這是火車街最迷人的生活節奏。",
+    "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Hanoi_Train_Street_%2851955804948%29.jpg/1280px-Hanoi_Train_Street_%2851955804948%29.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-21"
+   }
+  }
+ ]
+}
