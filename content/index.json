@@ -1,6 +1,6 @@
 {
  "generated": "build_seo.py",
- "count": 57,
+ "count": 61,
  "articles": [
   {
    "slug": "corporate-travel-guide",
@@ -53,6 +53,20 @@
     "tour_code": "CZV10BR270406V",
     "tour_url": "https://www.lohastravel.com.tw/travel_content.html?CZV10BR270406V",
     "date": "2026-12-22"
+   }
+  },
+  {
+   "slug": "europe-croatia-classic",
+   "file": "europe-croatia-classic.md",
+   "path": "content/articles/europe-croatia-classic.md",
+   "frontmatter": {
+    "title": "經典克羅埃西亞 12 日：十六湖、布萊德湖、杜布羅尼克與科特峽灣",
+    "category": "樂活提案",
+    "summary": "2027 年 10 月 16 日出發，長榮經曼谷中停飛往維也納，一路走進斯洛維尼亞布萊德湖與盧比安納、克羅埃西亞十六湖與科爾卡雙國家公園、杜布羅尼克老城、黑山科特峽灣雙島遊船、斯普利特戴克里先宮、札達爾海風琴與札格雷布，再以維也納收尾，十二天走完亞得里亞海最經典的一段。",
+    "cover": "https://images.pexels.com/photos/30160276/pexels-photo-30160276.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "tour_code": "CRA12BR271016A",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?CRA12BR271016A",
+    "date": "2026-12-26"
    }
   },
   {
@@ -452,6 +466,20 @@
    }
   },
   {
+   "slug": "korea-gyeongbokgung-story",
+   "file": "korea-gyeongbokgung-story.md",
+   "path": "content/articles/korea-gyeongbokgung-story.md",
+   "frontmatter": {
+    "title": "景福宮小故事：一座燒掉又站回來的宮殿，和穿韓服走進歷史的人們",
+    "category": "旅遊知識",
+    "summary": "首爾景福宮建於1395年，歷經大火、270年荒廢與殖民時期拆毀，又一步步站回來；從光化門守門將、勤政殿到慶會樓48根石柱，慢慢走懂這座朝鮮王朝的正宮。",
+    "cover": "https://images.pexels.com/photos/37436233/pexels-photo-37436233.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-26"
+   }
+  },
+  {
    "slug": "korea-jeju-blue",
    "file": "korea-jeju-blue.md",
    "path": "content/articles/korea-jeju-blue.md",
@@ -462,6 +490,20 @@
     "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Osulloc_Tea_Museum_%26_Fields%2C_Jeju.jpg/1280px-Osulloc_Tea_Museum_%26_Fields%2C_Jeju.jpg",
     "tour_code": "CJU05ZE270120WG",
     "tour_url": "https://www.lohastravel.com.tw/travel_content.html?CJU05ZE270120WG"
+   }
+  },
+  {
+   "slug": "korea-seoul-classic",
+   "file": "korea-seoul-classic.md",
+   "path": "content/articles/korea-seoul-classic.md",
+   "frontmatter": {
+    "title": "首爾5日：愛寶樂園、廣藏市場、益善洞與水原華城，不進人蔘保肝的經典玩法",
+    "category": "樂活提案",
+    "summary": "2027年3月9日出發，清州進出、不進人蔘保肝：汗蒸幕與世宗湖水公園暖身，愛寶樂園玩整天，再走水原星空圖書館2.0、水原華城、廣藏市場、弘大、益善洞與明洞，逐景點深度介紹與旅人提醒一次看懂。",
+    "cover": "https://images.unsplash.com/photo-1578648326394-134261db619b?fm=jpg&q=80&w=1600",
+    "tour_code": "SEL05ZE270309GB",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?SEL05ZE270309GB",
+    "date": "2026-12-26"
    }
   },
   {
@@ -594,6 +636,20 @@
     "category": "季節時刻",
     "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sunrise_in_Alishan.jpg/1280px-Sunrise_in_Alishan.jpg",
     "summary": "山上雲海、溫泉小鎮、海邊小鎮、老街散步，台灣冬天放空的四種方式與私房景點。"
+   }
+  },
+  {
+   "slug": "taiwan-yehliu-queens-head",
+   "file": "taiwan-yehliu-queens-head.md",
+   "path": "content/articles/taiwan-yehliu-queens-head.md",
+   "frontmatter": {
+    "title": "野柳女王頭小故事：一朵香菇，怎麼變成女王？",
+    "category": "旅遊知識",
+    "summary": "女王頭的地層有兩千萬年，臉孔卻是1962年才出現的；從蕈狀岩的形成、頸圍一年年變細，到不能觸摸的保護約定，認識這位北海岸最有名的女王。",
+    "cover": "https://media.taiwan.net.tw/zh-tw/Portal/Media/EncryptedCoverImage?f=AQAAANCMnd8BFdERjHoAwE%2fCl%2bsBAAAAvbBfkcsV7E%2bZl8k9QDSuPQAAAAACAAAAAAAQZgAAAAEAACAAAADx27VetHdeJWrKEGcI8ZruT9Wlb%2bxfVse2X7ditp6xkQAAAAAOgAAAAAIAACAAAAD44Lr0RFtJFSt0sjGZmjwH7rKhvkkLDqL7J5h7p0M9XzAAAABmyCo9TAUy%2bROdvCIJbliPKiEmzYnldFOILerBctNQ5%2bWM0FUm%2bFA0Hzsc%2fr0pBoBAAAAAk4arvAdtfTNrPTCaiwWj5CXKNXY6NEaU1jC36zWPBJfkqRo0zOSqZIl%2fDcottOFw1iaYpAOnQCsBgU2WvvYBJQ%3d%3d",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-26"
    }
   },
   {
