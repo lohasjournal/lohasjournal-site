@@ -2,7 +2,7 @@
 title: "野柳女王頭小故事：一朵香菇，怎麼變成女王？"
 category: "旅遊知識"
 summary: "女王頭的地層有兩千萬年，臉孔卻是1962年才出現的；從蕈狀岩的形成、頸圍一年年變細，到不能觸摸的保護約定，認識這位北海岸最有名的女王。"
-cover: "https://media.taiwan.net.tw/zh-tw/Portal/Media/EncryptedCoverImage?f=AQAAANCMnd8BFdERjHoAwE%2fCl%2bsBAAAAvbBfkcsV7E%2bZl8k9QDSuPQAAAAACAAAAAAAQZgAAAAEAACAAAADx27VetHdeJWrKEGcI8ZruT9Wlb%2bxfVse2X7ditp6xkQAAAAAOgAAAAAIAACAAAAD44Lr0RFtJFSt0sjGZmjwH7rKhvkkLDqL7J5h7p0M9XzAAAABmyCo9TAUy%2bROdvCIJbliPKiEmzYnldFOILerBctNQ5%2bWM0FUm%2bFA0Hzsc%2fr0pBoBAAAAAk4arvAdtfTNrPTCaiwWj5CXKNXY6NEaU1jC36zWPBJfkqRo0zOSqZIl%2fDcottOFw1iaYpAOnQCsBgU2WvvYBJQ%3d%3d"
+cover: "/images/uploads/yehliu-queens-head-cover-20261226.jpg"
 tour_code: ""
 tour_url: ""
 date: "2026-12-26"
@@ -19,7 +19,7 @@ date: "2026-12-26"
 
 真正的轉折發生在1962年前後。女王頭頂部結核上的一道節理斷裂，一塊岩石崩落，原本圓圓的香菇頭，突然出現了修長的頸部和清晰的側臉輪廓，神似英國女王的頭像。換句話說，石頭本身很老，但「女王」這個模樣，是1962年左右才被大自然一刀切出來的，至今不過六十多年。
 
-![野柳海蝕平台上的蕈狀岩群](https://media.taiwan.net.tw/zh-tw/Portal/Media/EncryptedCoverImage?f=AQAAANCMnd8BFdERjHoAwE%2fCl%2bsBAAAAvbBfkcsV7E%2bZl8k9QDSuPQAAAAACAAAAAAAQZgAAAAEAACAAAADcE81wxkTUb1xor%2fhhwtQxHxUHEmff6AG8K6mF51rVZwAAAAAOgAAAAAIAACAAAACR%2bjpucvCU%2fAtpG2ib8yMq16O%2fvEcivu1%2bVxHw%2bprHjDAAAAAHOhJFAQdPeiv8AxLi5yoBJxAFy7T2BSswkLebaCGhBTW7%2ffA%2fWzBKmo3vFwgnnX5AAAAAwGYilCYji09ArxdV8lmP79j1l8ELFtET3aU9F%2bf6%2fmQcMqyFd5EzSDJWDIr2FNH%2fkhmdmnZpbe2qDzXDJz0GHw%3d%3d)
+![野柳海蝕平台上的蕈狀岩群](/images/uploads/yehliu-mushroom-rocks-20261226.jpg)
 *野柳的蕈狀岩群，女王頭是其中最有名的一朵「香菇」｜拍攝者：尖端攝影綜藝有限公司，製作單位：交通部觀光署，完全授權，依政府資料開放授權條款（觀光多媒體開放資料）*
 
 ## 一場攝影展，讓漁村一夜爆紅
