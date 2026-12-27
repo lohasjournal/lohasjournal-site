@@ -1,6 +1,6 @@
 {
  "generated": "build_seo.py",
- "count": 61,
+ "count": 63,
  "articles": [
   {
    "slug": "corporate-travel-guide",
@@ -611,6 +611,34 @@
     "tour_code": "",
     "tour_url": "",
     "date": "2026-12-23"
+   }
+  },
+  {
+   "slug": "taiwan-kinmen-classic",
+   "file": "taiwan-kinmen-classic.md",
+   "path": "content/articles/taiwan-kinmen-classic.md",
+   "frontmatter": {
+    "title": "金門3日：金門大橋跨海去小金門、翟山坑道、山后古厝與後浦小鎮，4人成行的經典玩法",
+    "category": "樂活提案",
+    "summary": "2027年1月17日出發3天，4人成行：金門酒廠與金門大橋跨海到烈嶼，馬山觀測所、山后民俗村、八二三戰史館與建功嶼潮間帶，再走翟山坑道、莒光樓與後浦小鎮。逐景點故事、購物站與航班提醒一次看懂。",
+    "cover": "/images/uploads/kinmen-bridge-cover-20261227.jpg",
+    "tour_code": "KMN03B7270117W",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?KMN03B7270117W",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "slug": "taiwan-lukang-tianhou-temple",
+   "file": "taiwan-lukang-tianhou-temple.md",
+   "path": "content/articles/taiwan-lukang-tianhou-temple.md",
+   "frontmatter": {
+    "title": "鹿港天后宮小故事：全世界只剩一尊的湄洲開基二媽，住在鹿港",
+    "category": "旅遊知識",
+    "summary": "相傳創建於明末清初的鹿港天后宮，奉祀施琅渡海時恭請來台的湄洲開基二媽；從港市興衰、八卦藻井到媽祖生日遶境，認識這座國定古蹟。",
+    "cover": "/images/uploads/lukang-tianhou-cover-20261227.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-27"
    }
   },
   {
