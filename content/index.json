@@ -1,6 +1,6 @@
 {
  "generated": "build_seo.py",
- "count": 63,
+ "count": 65,
  "articles": [
   {
    "slug": "corporate-travel-guide",
@@ -600,6 +600,20 @@
    }
   },
   {
+   "slug": "taiwan-bald-cypress-season",
+   "file": "taiwan-bald-cypress-season.md",
+   "path": "content/articles/taiwan-bald-cypress-season.md",
+   "frontmatter": {
+    "title": "台灣落羽松季預告：2027年1至2月，從三星、大溪到后里與南投這樣追",
+    "category": "季節時刻",
+    "summary": "落羽松不是某一天集體變紅，而是隨海拔與天候陸續由綠轉金、橘紅再落葉。這篇以宜蘭三星、桃園大溪月眉、台中后里泰安與南投杉林溪、向山為主，整理2027年1至2月的預告攻略；實際轉色與開放狀況出發前務必以現況為準。",
+    "cover": "/images/uploads/cypress-cover-20261227.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-27"
+   }
+  },
+  {
    "slug": "taiwan-jiufen-story",
    "file": "taiwan-jiufen-story.md",
    "path": "content/articles/taiwan-jiufen-story.md",
@@ -653,6 +667,20 @@
     "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Qinbi_Village_2024-09-11.jpg/1280px-Qinbi_Village_2024-09-11.jpg",
     "tour_code": "LZN05B7270324V",
     "tour_url": "https://www.lohastravel.com.tw/travel_content.html?LZN05B7270324V"
+   }
+  },
+  {
+   "slug": "taiwan-plum-blossom-season",
+   "file": "taiwan-plum-blossom-season.md",
+   "path": "content/articles/taiwan-plum-blossom-season.md",
+   "frontmatter": {
+    "title": "台灣梅花季預告：越冷越開花，2027年1月賞梅地圖先收好",
+    "category": "季節時刻",
+    "summary": "台灣梅花約在12月下旬到1月下旬綻放，冷空氣越強、花開得越有精神。先收好南投信義鄉、嘉義梅山、台南梅嶺、新竹清華梅園四處賞梅地，2027年1月出發前再查當地花況公告，追一場屬於台灣冬天的白色浪漫。",
+    "cover": "/images/uploads/plum-cover-20261227.jpg",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-27"
    }
   },
   {
