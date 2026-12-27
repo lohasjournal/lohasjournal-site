@@ -926,7 +926,7 @@ function igSection(){
 }
 
 function home(){
-  var hero=byId("tohoku-snow");
+  var hero=byId("europe-iceland-aurora")||byId("tohoku-snow");
   var picks=[byId("kyushu-winter"),byId("kansai-family"),byId("taiwan-winter")];
   var know=[byId("onsen-knowledge"),byId("strawberry-season"),byId("taiwan-winter"),byId("kyushu-winter")];
 
@@ -962,10 +962,10 @@ function home(){
 
   var h='';
   h+='<div class="hero"><img loading="lazy" src="'+esc(heroIm.img)+'" alt="'+esc(heroIm.alt)+'">'
-    +'<div class="wrap hero-copy"><div class="hero-title"><span class="kicker">本週主題・雪國時刻</span>'
-    +'<h1>銀山溫泉的雪夜，<br>是冬天最安靜的邀請</h1></div>'
+    +'<div class="wrap hero-copy"><div class="hero-title"><span class="kicker">本週主題・歐洲冬季極光與雪國</span>'
+    +'<h1>歐洲冬季極光與雪國，<br>把冬天過成一場光的旅行</h1></div>'
     +'<div class="hero-actions"><p>'+esc(hero.dek)+'</p>'
-    +'<a class="btn" href="#/article/'+hero.id+'">讀這篇東北雪國指南</a> '
+    +'<a class="btn" href="#/article/'+hero.id+'">讀冰島極光提案</a> '
     +'<a class="btn ghost" href="#/cat/seasons">看季節時刻</a></div></div>'
     +'</div>';
 
