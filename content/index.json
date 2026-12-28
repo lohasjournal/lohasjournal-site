@@ -1,6 +1,6 @@
 {
  "generated": "build_seo.py",
- "count": 65,
+ "count": 67,
  "articles": [
   {
    "slug": "corporate-travel-guide",
@@ -53,6 +53,20 @@
     "tour_code": "CZV10BR270406V",
     "tour_url": "https://www.lohastravel.com.tw/travel_content.html?CZV10BR270406V",
     "date": "2026-12-22"
+   }
+  },
+  {
+   "slug": "europe-charles-bridge-story",
+   "file": "europe-charles-bridge-story.md",
+   "path": "content/articles/europe-charles-bridge-story.md",
+   "frontmatter": {
+    "title": "查理大橋小故事：布拉格六百多歲的石橋，橋上三十尊雕像在看什麼？",
+    "category": "旅遊知識",
+    "summary": "1357年奠基、兩端是哥德式橋塔、橋欄站著三十尊巴洛克雕像——查理大橋不只是布拉格的明信片，也是一座露天雕塑博物館與許願之地。",
+    "cover": "https://images.pexels.com/photos/29986005/pexels-photo-29986005.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    "tour_code": "CZV10BR270406V",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?CZV10BR270406V",
+    "date": "2026-12-28"
    }
   },
   {
@@ -218,6 +232,20 @@
     "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Matterhorn%2C_March_2019_%2801%29.jpg/1280px-Matterhorn%2C_March_2019_%2801%29.jpg",
     "tour_code": "SWS10BR270113PAK",
     "tour_url": "https://www.lohastravel.com.tw/travel_content.html?SWS10BR270113PAK"
+   }
+  },
+  {
+   "slug": "europe-turkey-classic",
+   "file": "europe-turkey-classic.md",
+   "path": "content/articles/europe-turkey-classic.md",
+   "frontmatter": {
+    "title": "土耳其全覽12日：卡帕多奇亞熱氣球、棉堡石灰華、艾菲索斯古城與伊斯坦堡連泊二晚",
+    "category": "樂活提案",
+    "summary": "2027年2月20日直飛出發12天：伊斯坦堡、布爾薩、艾菲索斯、棉堡、孔亞、卡帕多奇亞、安卡拉再回伊斯坦堡連泊二晚。逐景點故事、購物站、航班與旅人提醒一次看懂。",
+    "cover": "https://images.pexels.com/photos/37310637/pexels-photo-37310637.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    "tour_code": "TUR12TK270220B",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?TUR12TK270220B",
+    "date": "2026-12-28"
    }
   },
   {
@@ -799,8 +827,8 @@
     "category": "樂活提案",
     "summary": "跟團半自助走洛杉磯：聖塔莫尼卡海邊、好萊塢星光大道、葛瑞菲斯天文台與棕櫚泉旋轉纜車，加州陽光深度攻略。",
     "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Santa_Monica_Pier_Sunset.jpg/1280px-Santa_Monica_Pier_Sunset.jpg",
-    "tour_code": "USW07JX261225PAKA",
-    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?USW07JX261225PAKA"
+    "tour_code": "",
+    "tour_url": ""
    }
   },
   {
