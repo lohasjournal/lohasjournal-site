@@ -4,8 +4,8 @@ date: "2026-12-19"
 category: "樂活提案"
 summary: "跟團半自助走洛杉磯：聖塔莫尼卡海邊、好萊塢星光大道、葛瑞菲斯天文台與棕櫚泉旋轉纜車，加州陽光深度攻略。"
 cover: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Santa_Monica_Pier_Sunset.jpg/1280px-Santa_Monica_Pier_Sunset.jpg"
-tour_code: "USW07JX261225PAKA"
-tour_url: "https://www.lohastravel.com.tw/travel_content.html?USW07JX261225PAKA"
+tour_code: ""
+tour_url: ""
 ---
 洛杉磯不是一座用走的就能看懂的城市，它更像許多小鎮拼在一起：海邊的聖塔莫尼卡、電影的好萊塢、山丘上的天文台、沙漠邊的棕櫚泉。這趟跟團半自助七日的好處，是長途移動與住宿有人安排，又保留自由探索的時間，第一次去美國西岸、想輕鬆又不想被行程綁死的人特別適合。加州冬天陽光依然明亮，白天薄外套、晚上加一層，是台灣人最容易適應的美國季節。
 
@@ -119,7 +119,7 @@ tour_url: "https://www.lohastravel.com.tw/travel_content.html?USW07JX261225PAKA"
 - 參考價格：大人 NT$39,800，訂金 NT$10,000（以官網公告為準）
 - 航班：星宇航空 JX010 桃園20:30→安大略15:55；回程 JX009（時間以行前說明為準）
 - 出團：聯營團體，以《美麗星世界》名稱出團，最低16人
-- 席位與成團狀態官網未公開，報名前請向樂活旅遊確認；美國入境 ESTA 等規定請見行程頁
+- 狀態：2026/12/25 出發梯次官網顯示「報名額滿」，本文保留為洛杉磯旅遊指南；想找下一梯次或客製行程，請用 LINE 向樂活旅遊詢問
 
 ## 旅人提醒
 
@@ -132,4 +132,4 @@ tour_url: "https://www.lohastravel.com.tw/travel_content.html?USW07JX261225PAKA"
 
 **Q：冬天去洛杉磯會冷嗎？** 白天多半溫和舒適，晚上與山上較冷，帶一件厚外套即可應付多數場景。
 
-讀完想出發了嗎？點下方按鈕看樂活旅遊官網行程頁，或加入 LINE 詢問席位。樂活旅遊（樂活旅行社）台北：臺北市松山區南京東路3段346之3號9樓，(02)2777-1997；官網 https://www.lohastravel.com.tw/
+讀完想出發了嗎？本梯次已報名額滿，想問下一梯次或客製包團，歡迎加入 LINE 詢問。LINE：https://lin.ee/6aOLpVT 。樂活旅遊（樂活旅行社）台北：臺北市松山區南京東路3段346之3號9樓，(02)2777-1997；官網 https://www.lohastravel.com.tw/
