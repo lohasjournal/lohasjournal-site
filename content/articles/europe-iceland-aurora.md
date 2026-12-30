@@ -2,11 +2,13 @@
 title: "經典冰島極光 10 日：藍湖溫泉、藍冰洞、冰川健行與冰島馬"
 category: "樂活提案"
 summary: "2027 年 2 月 11 日出發，長榮直飛巴黎轉往冰島：泡藍湖溫泉、走金環間歇泉與黃金瀑布、深入瓦特納冰川藍冰洞與冰河湖、漫步黑沙灘與南岸瀑布、騎乘冰島馬，再以巴黎收尾，十天走完冰島冬天的經典清單。"
-cover: "https://images.pexels.com/photos/3907841/pexels-photo-3907841.jpeg?auto=compress&cs=tinysrgb&w=1280"
+cover: "/images/uploads/iceland-jokulsarlon-cover-20261230.jpg"
 tour_code: "EUX10BR270211A"
 tour_url: "https://www.lohastravel.com.tw/travel_content.html?EUX10BR270211A"
 date: "2026-12-24"
 ---
+*封面：冰島冰河湖*
+
 冰島是那種看過照片就忘不掉、真正踏上土地又會被震撼第二次的地方：乳藍色的溫泉冒著蒸氣、間歇泉從地底噴向天空、冰川裂縫透出寶石般的藍、黑沙灘的浪一波波拍上玄武岩柱，夜裡只要雲層散開，整座島都在極光帶之下。這條「經典冰島極光 10 日」把冰島冬天的經典元素一次排好——藍湖溫泉、騎乘冰島馬、藍冰洞、冰川健行、間歇泉與黃金瀑布、傑古沙龍冰河湖、黑沙灘與南岸瀑布、雷克雅維克市區，再加上小龍蝦餐，並以巴黎作為進出門戶，前後各留一段花都時光。2027 年 2 月 11 日（星期四）出發，10 天，團費 NT$175,800、訂金 NT$50,000，官網顯示第二人折扣 NT$4,000；本行程為聯營團體，最低出團人數 16 人、派遣領隊隨行。先說最誠實的一句話：極光是自然現象，沒有任何行程能保證看得到；這趟旅程的價值，是把「看見的機會」與「就算沒看見也滿載而歸」的體驗同時拉到最高。這篇帶你逐項看懂每個景點為什麼值得、2 月的冰島是什麼樣子、哪些細節出發前一定要先確認。
 
 ## 為什麼 2 月去冰島：極光季與冰洞季的交會點
@@ -154,9 +156,9 @@ A：本行程為聯營團體，最低出團人數 16 人、派遣領隊隨行，
 
 ## 照片來源
 
-本文照片為 Pexels 免費授權（Free License，可免費使用，含商業用途）之真實攝影作品，逐張來源如下：
+本文照片為 Unsplash／Pexels 免費授權（可免費使用，含商業用途）之真實攝影作品，逐張來源如下：
 
-- 封面・冰島馬與極光：Evgeny Tchebotarev，Pexels 免費授權，https://www.pexels.com/photo/brown-horse-near-rocky-mountain-3907841/
+- 封面・冰島冰河湖（傑古沙龍）：Marco Grosso，Unsplash 免費授權
 - 藍湖溫泉：It's MJ!，Pexels 免費授權，https://www.pexels.com/photo/people-bathing-in-the-pool-of-the-blue-lagoon-geothermal-spa-in-iceland-20955080/
 - 黃金瀑布冬景：Asta Leung，Pexels 免費授權，https://www.pexels.com/photo/majestic-gullfoss-waterfall-in-iceland-s-winter-landscape-33782368/
 - 傑古沙龍冰河湖：X1ntao ZHOU，Pexels 免費授權，https://www.pexels.com/photo/stunning-icebergs-in-jokulsarlon-glacier-lagoon-32014201/
