@@ -20,8 +20,8 @@ date: "2026-12-30"
 
 冷知識是：聖托里尼的藍頂教堂多到數不清，但三鐘教堂之所以成為「那一個」，靠的是位置。它正好立在火山口懸崖邊，站在它上方的道路與小平台往下看，藍頂在前、三口鐘在右、火山口中央的尼亞卡梅尼島（Nea Kameni）在後，一個畫面同時收齊教堂、海洋與火山——構圖是現成的，誰站對位置都能拍出明信片。這也是為什麼經典角度是「從上方俯拍」，而不是站在教堂門口平拍。
 
-![費拉白牆藍頂教堂](https://images.pexels.com/photos/12397746/pexels-photo-12397746.jpeg?auto=compress&w=1260&h=750&dpr=1)
-*費拉一帶的藍頂教堂群，三鐘教堂是其中最有名的一座*
+![費拉火山口懸崖與白牆建築](https://images.pexels.com/photos/17271499/pexels-photo-17271499.jpeg?auto=compress&w=1260&h=750&dpr=1)
+*從費拉火山口步道望向懸崖白牆與愛琴海，三鐘教堂就在這條步道上*
 
 ## 清晨的教堂，和白天的教堂是兩座教堂
 
@@ -38,4 +38,4 @@ date: "2026-12-30"
 
 ## 照片來源
 
-本文照片為 Pexels 免費授權之真實攝影作品：封面三鐘教堂（Federico Abis）；三鐘教堂低角度（Atypeek Dgn）；費拉教堂（Atypeek Dgn）；藍頂與愛琴海（Diego F. Parra）。
+本文照片為 Pexels 免費授權之真實攝影作品：封面三鐘教堂（Federico Abis）；三鐘教堂低角度（Atypeek Dgn）；費拉火山口（George Zografidis）；藍頂與愛琴海（Diego F. Parra）。
