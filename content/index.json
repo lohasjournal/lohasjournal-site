@@ -1,6 +1,6 @@
 {
  "generated": "build_seo.py",
- "count": 67,
+ "count": 71,
  "articles": [
   {
    "slug": "corporate-travel-guide",
@@ -95,6 +95,20 @@
     "cover": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest_Night_Parlament_1.jpg?width=1280",
     "tour_code": "NBU10270716A",
     "tour_url": "https://www.lohastravel.com.tw/travel_content.html?NBU10270716A"
+   }
+  },
+  {
+   "slug": "europe-dolomites-north-italy",
+   "file": "europe-dolomites-north-italy.md",
+   "path": "content/articles/europe-dolomites-north-italy.md",
+   "frontmatter": {
+    "title": "北義多洛米蒂13日：刀鋒山、富內斯山谷、三尖峰與布萊埃斯湖的阿爾卑斯慢旅行",
+    "category": "樂活提案",
+    "summary": "2027年4月12日長榮直飛米蘭13天：多洛米蒂刀鋒山、富內斯山谷、三尖峰、布萊埃斯湖、密蘇里那湖，北義山區深度慢旅。",
+    "cover": "https://images.pexels.com/photos/25489257/pexels-photo-25489257.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    "tour_code": "ITY13BR270412A",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?ITY13BR270412A",
+    "date": "2026-12-30"
    }
   },
   {
@@ -222,6 +236,20 @@
    }
   },
   {
+   "slug": "europe-santorini-three-bells-story",
+   "file": "europe-santorini-three-bells-story.md",
+   "path": "content/articles/europe-santorini-three-bells-story.md",
+   "frontmatter": {
+    "title": "聖托里尼三鐘教堂小故事：藍頂白牆與三口鐘，為什麼是全希臘最常被複製的畫面？",
+    "category": "旅遊知識",
+    "summary": "1757年建成、1956年地震後修復，三鐘教堂位在費拉與Firostefani交界的火山口邊緣。清晨去、站對位置，才看得見它真正的樣子。",
+    "cover": "https://images.pexels.com/photos/17919741/pexels-photo-17919741.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-30"
+   }
+  },
+  {
    "slug": "europe-switzerland",
    "file": "europe-switzerland.md",
    "path": "content/articles/europe-switzerland.md",
@@ -327,6 +355,20 @@
    }
   },
   {
+   "slug": "indonesia-bali-classic",
+   "file": "indonesia-bali-classic.md",
+   "path": "content/articles/indonesia-bali-classic.md",
+   "frontmatter": {
+    "title": "峇里島5日：烏布神鷹文化公園、ATV越野與美樂滋全包式渡假村，1人可報名小團",
+    "category": "樂活提案",
+    "summary": "2027年1月20日出發5天，長榮直飛，散客合車、滿6人出發：烏布漫遊、神鷹文化公園、藍色斷崖與全包式渡假村，適合員工旅遊與第一次峇里島。",
+    "cover": "https://images.pexels.com/photos/18772367/pexels-photo-18772367.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    "tour_code": "DPS05BR270120E",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?DPS05BR270120E",
+    "date": "2026-12-30"
+   }
+  },
+  {
    "slug": "japan-arashiyama-train",
    "file": "japan-arashiyama-train.md",
    "path": "content/articles/japan-arashiyama-train.md",
@@ -394,6 +436,20 @@
     "tour_code": "",
     "tour_url": "",
     "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "japan-kiyomizu-dera-story",
+   "file": "japan-kiyomizu-dera-story.md",
+   "path": "content/articles/japan-kiyomizu-dera-story.md",
+   "frontmatter": {
+    "title": "清水寺小故事：一千二百年的木舞台不用一根釘子，京都人為什麼說「從清水舞台跳下去」？",
+    "category": "旅遊知識",
+    "summary": "778年開山、本堂舞台以139根櫸木柱撐起、不用釘子，音羽瀑布三道泉水各代表一種願望。清水寺是京都的門面，也是一堂木造建築課。",
+    "cover": "https://images.pexels.com/photos/32207826/pexels-photo-32207826.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    "tour_code": "",
+    "tour_url": "",
+    "date": "2026-12-30"
    }
   },
   {
