@@ -1,6 +1,6 @@
 {
  "generated": "build_seo.py",
- "count": 71,
+ "count": 73,
  "articles": [
   {
    "slug": "corporate-travel-guide",
@@ -236,6 +236,20 @@
    }
   },
   {
+   "slug": "europe-sagrada-familia-story",
+   "file": "europe-sagrada-familia-story.md",
+   "path": "content/articles/europe-sagrada-familia-story.md",
+   "frontmatter": {
+    "title": "聖家堂小故事：蓋了144年，2026年它終於成為世界最高的教堂",
+    "category": "旅遊知識",
+    "summary": "1882年動工、高第接手後獻上一生，2026年2月中央耶穌塔完工，172.5公尺成為世界最高教堂。聖家堂還沒蓋完，但它已經是巴塞隆納的心臟。",
+    "cover": "https://images.pexels.com/photos/33053354/pexels-photo-33053354.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    "tour_code": "SPN11TK270223AB",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?SPN11TK270223AB",
+    "date": "2026-12-31"
+   }
+  },
+  {
    "slug": "europe-santorini-three-bells-story",
    "file": "europe-santorini-three-bells-story.md",
    "path": "content/articles/europe-santorini-three-bells-story.md",
@@ -247,6 +261,20 @@
     "tour_code": "",
     "tour_url": "",
     "date": "2026-12-30"
+   }
+  },
+  {
+   "slug": "europe-spain-classic",
+   "file": "europe-spain-classic.md",
+   "path": "content/articles/europe-spain-classic.md",
+   "frontmatter": {
+    "title": "經典西班牙11日：聖家堂主塔完工後的第一個春天，從馬德里一路玩到巴塞隆納",
+    "category": "樂活提案",
+    "summary": "2027年2月23日出發11天，土耳其航空馬德里進、巴塞隆納出雙點全覽：塞哥維亞水道橋、哥多華清真寺、塞維利亞、隆達、阿爾罕布拉宮與聖家堂，一次看懂西班牙的羅馬、摩爾與高第。",
+    "cover": "https://images.pexels.com/photos/37222468/pexels-photo-37222468.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    "tour_code": "SPN11TK270223AB",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?SPN11TK270223AB",
+    "date": "2026-12-31"
    }
   },
   {
