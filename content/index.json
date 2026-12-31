@@ -1,6 +1,6 @@
 {
  "generated": "build_seo.py",
- "count": 73,
+ "count": 75,
  "articles": [
   {
    "slug": "corporate-travel-guide",
@@ -39,6 +39,20 @@
     "tour_code": "",
     "tour_url": "",
     "date": "2026-12-21"
+   }
+  },
+  {
+   "slug": "egypt-nile-classic",
+   "file": "egypt-nile-classic.md",
+   "path": "content/articles/egypt-nile-classic.md",
+   "frontmatter": {
+    "title": "埃及10日：金字塔、尼羅河與大埃及博物館，2027年春天走進五千年文明",
+    "category": "樂活提案",
+    "summary": "2027年3月11日出發10天，NT$72,800、保證出團。從吉薩金字塔與獅身人面像、大埃及博物館、開羅老城與哈利利市集，沿尼羅河到盧克索、阿斯旺與阿布辛貝，一次讀懂法老、神殿與河流文明；每日行程、航班與包含項目以官網行程頁為準。",
+    "cover": "https://images.pexels.com/photos/17809571/pexels-photo-17809571.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    "tour_code": "MID10MU270311A",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?MID10MU270311A",
+    "date": "2026-12-31"
    }
   },
   {
@@ -629,6 +643,18 @@
     "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Kurokawa-Onsen_Light-up.jpg/1280px-Kurokawa-Onsen_Light-up.jpg",
     "tour_code": "KMJ05JX270117WE",
     "tour_url": "https://www.lohastravel.com.tw/travel_content.html?KMJ05JX270117WE"
+   }
+  },
+  {
+   "slug": "morocco-chefchaouen-story",
+   "file": "morocco-chefchaouen-story.md",
+   "path": "content/articles/morocco-chefchaouen-story.md",
+   "frontmatter": {
+    "title": "舍夫沙萬小故事：摩洛哥藍色小鎮，為什麼整座城都刷成藍色？",
+    "category": "旅遊知識",
+    "summary": "1471年為抵禦葡萄牙人而建的里夫山要塞，後來收容安達盧西亞穆斯林與猶太難民。舍夫沙萬的藍沒有單一答案，卻把歷史、信仰與日常生活都刷進了巷弄裡。",
+    "cover": "https://images.pexels.com/photos/5472527/pexels-photo-5472527.jpeg?auto=compress&w=1600",
+    "date": "2026-12-31"
    }
   },
   {
