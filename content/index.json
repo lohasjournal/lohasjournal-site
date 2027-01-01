@@ -1,6 +1,6 @@
 {
  "generated": "build_seo.py",
- "count": 75,
+ "count": 77,
  "articles": [
   {
    "slug": "corporate-travel-guide",
@@ -655,6 +655,34 @@
     "summary": "1471年為抵禦葡萄牙人而建的里夫山要塞，後來收容安達盧西亞穆斯林與猶太難民。舍夫沙萬的藍沒有單一答案，卻把歷史、信仰與日常生活都刷進了巷弄裡。",
     "cover": "https://images.pexels.com/photos/5472527/pexels-photo-5472527.jpeg?auto=compress&w=1600",
     "date": "2026-12-31"
+   }
+  },
+  {
+   "slug": "newzealand-south-island-classic",
+   "file": "newzealand-south-island-classic.md",
+   "path": "content/articles/newzealand-south-island-classic.md",
+   "frontmatter": {
+    "title": "星境紐西蘭南島11日：米佛峽灣、庫克山冰河船與皇后鎮連泊，2027年秋天走進南半球的星空",
+    "category": "樂活提案",
+    "summary": "2027年5月8日出發11天，NT$133,800、訂金NT$30,000，聯營團體。搭星宇航空經雪梨前往奧克蘭，深入南島：阿爾卑斯山號高山火車、庫克山國家公園冰河船、米佛峽灣遊船、皇后鎮連泊兩晚搭百年蒸汽船、蒂卡波湖好牧羊人教堂與第阿納螢火蟲洞。席位、小費與每日細節以官網行程頁為準。",
+    "cover": "https://images.pexels.com/photos/870711/pexels-photo-870711.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    "tour_code": "NZP11JX270508JSA",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?NZP11JX270508JSA",
+    "date": "2027-01-01"
+   }
+  },
+  {
+   "slug": "newzealand-tekapo-good-shepherd-story",
+   "file": "newzealand-tekapo-good-shepherd-story.md",
+   "path": "content/articles/newzealand-tekapo-good-shepherd-story.md",
+   "frontmatter": {
+    "title": "好牧羊人教堂小故事：蒂卡波湖畔的石頭教堂，祭壇後面是一整片星空",
+    "category": "旅遊知識",
+    "summary": "1935年落成於紐西蘭蒂卡波湖畔的好牧羊人教堂，是為了紀念麥肯齊地區的拓荒者而建。祭壇後方沒有彩繪玻璃，只有一面望向湖與山的窗；旁邊的牧羊犬銅像，則紀念與拓荒者一起工作的邊境牧羊犬。",
+    "cover": "https://images.pexels.com/photos/7549015/pexels-photo-7549015.jpeg?auto=compress&w=1260&h=750&dpr=1",
+    "tour_code": "NZP11JX270508JSA",
+    "tour_url": "https://www.lohastravel.com.tw/travel_content.html?NZP11JX270508JSA",
+    "date": "2027-01-01"
    }
   },
   {
